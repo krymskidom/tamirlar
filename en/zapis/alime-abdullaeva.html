@@ -1,0 +1,251 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alime Abdullayeva — Tamırlar</title><style>*{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;color:#0B0D0C;background:#D8E0DF;line-height:1.6;font-size:17px}
+a{color:#A61E2A;text-decoration:none}a:hover{text-decoration:underline}
+img{max-width:100%}
+.top{padding:34px 32px 24px;display:flex;align-items:center;justify-content:center}
+.top img{height:112px;display:block}
+nav.main{background:#111413;position:sticky;top:0;z-index:50}
+nav.main ul{list-style:none;margin:0 auto;padding:0;max-width:1480px;display:flex;flex-wrap:wrap;justify-content:center;gap:0}
+nav.main li{position:relative}
+nav.main a{display:block;color:#D8E0DF;font-size:12px;letter-spacing:.8px;text-transform:uppercase;font-weight:500;padding:17px 11px;white-space:nowrap}
+nav.main a:hover{color:#fff;background:#A61E2A;text-decoration:none}
+nav.main a.on{color:#A61E2A}
+nav.main li.lang{margin-left:6px}
+nav.main li.lang.first{margin-left:28px;border-left:1px solid #2c3230;padding-left:10px}
+nav.main li.lang a{padding:17px 8px;letter-spacing:1.2px;color:#8b9693}
+nav.main li.lang a.on{color:#D8E0DF}
+nav.main a.on:hover{color:#fff}
+nav.main li ul{display:none;position:absolute;left:0;top:100%;background:#111413;min-width:260px;flex-direction:column;padding:6px 0;gap:0}
+nav.main li:hover ul{display:flex}
+nav.main li ul a{padding:11px 20px;letter-spacing:1.1px}
+.hero{position:relative;background:#0B0D0C center 40%/cover no-repeat;color:#fff;padding:120px 32px 110px;text-align:center;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(6,7,7,.34),rgba(6,7,7,.56))}
+.hero>*{position:relative}
+.hero h1{margin:0;font-size:54px;font-weight:900;letter-spacing:-.5px;color:#A61E2A;line-height:1.08;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hero p{margin:14px auto 0;max-width:40em;font-size:19px;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.hero .credit{position:absolute;right:16px;bottom:10px;margin:0;font-size:11px;letter-spacing:.6px;color:rgba(255,255,255,.45);text-shadow:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px 70px}
+.crumbs{font-size:12px;color:#6d7876;margin:26px 0 0;letter-spacing:1.4px;text-transform:uppercase}
+h1.pg{font-size:40px;margin:26px 0 10px;font-weight:900;letter-spacing:-.4px}
+h2{font-size:25px;margin:38px 0 14px;font-weight:900}
+.lead{font-size:19px;color:#3c4442;max-width:46em}
+.filters{background:#fff;padding:18px 22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:26px}
+.filters label{font-size:12px;letter-spacing:2px;color:#6d7876;margin-right:6px}
+.filters select{font:inherit;font-size:15px;padding:9px 12px;border:1px solid #cdd6d5;background:#fff;color:#0B0D0C;width:230px}
+.filters input{font:inherit;font-size:15px;padding:9px 12px;border:1px solid #cdd6d5;background:#fff;color:#0B0D0C}
+.filters input{min-width:260px;flex:1}
+.filters button{font:inherit;font-size:15px;background:none;border:0;color:#A61E2A;cursor:pointer}
+.count{font-size:12px;color:#6d7876;margin:20px 0;letter-spacing:1.6px;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:#fff;display:block;color:inherit;transition:transform .12s}
+.card .thumb{position:relative;aspect-ratio:16/9;background:#0B0D0C center/cover no-repeat}
+.card .thumb:after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:#A61E2A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23fff'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/22px no-repeat}
+.card .nm{position:absolute;left:0;bottom:0;right:0;padding:12px 16px;color:#fff;font-size:15px;letter-spacing:2px;text-transform:uppercase;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.card .b{padding:18px 20px 20px}
+.card h3{margin:0 0 8px;font-size:19px;color:#A61E2A}
+.card p{margin:0 0 6px;font-size:15px;color:#3c4442}
+.card:hover{transform:translateY(-3px)}
+.tag{display:inline-block;font-size:11px;letter-spacing:1px;text-transform:uppercase;padding:4px 10px;margin-top:10px;background:#D8E0DF;color:#3c4442}
+.rec{display:grid;grid-template-columns:1fr 350px;gap:30px;margin-top:14px}
+.player{aspect-ratio:16/9;background:#0B0D0C}
+.player iframe{width:100%;height:100%;border:0;display:block}
+.cardbox{background:#fff;padding:26px}
+.cardbox .ttl{font-size:12px;letter-spacing:2px;color:#A61E2A;margin-bottom:16px;text-transform:uppercase}
+.cardbox dt{font-size:13px;color:#6d7876;margin-top:14px}
+.cardbox dd{margin:2px 0 0;font-size:15px}
+.txt{max-width:44em;font-size:19px;background:#fff;padding:30px 36px}
+.txt p{margin:0 0 1em}
+hr{border:0;border-top:1px solid #b9c5c3;margin:44px 0 0}
+.hint{font-size:14px;color:#6d7876;margin-top:12px}
+.places{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:19px;margin:0;padding:0;list-style:none}
+.old{text-decoration:line-through;text-decoration-color:#A61E2A;text-decoration-thickness:3px}
+.big{font-size:54px;font-weight:900;margin:20px 0 2px;letter-spacing:-.6px}
+.ren{font-size:13px;letter-spacing:2px;color:#A61E2A;margin:8px 0 0;text-transform:uppercase}
+.cblock{margin:30px 0;background:#fff}
+.cblock>h3{background:#A61E2A;color:#fff;margin:0;padding:20px 28px;font-size:21px;line-height:1.35;font-weight:900}
+.cblock .sub2{background:#0B0D0C;margin:0;padding:14px 28px;font-size:15px;color:#D8E0DF}
+.cblock .body{padding:6px 28px 24px}
+.cblock .grp{font-size:12px;letter-spacing:2px;color:#A61E2A;margin:24px 0 0;text-transform:uppercase}
+.cnum{font-size:12px;letter-spacing:2px;color:#6d7876;padding:16px 28px 0;text-transform:uppercase}
+.wit{padding:18px 0;border-bottom:1px solid #e3e9e8}
+.wit:last-child{border-bottom:0}
+.wit p{margin:0;font-size:19px}
+.wit .who{display:block;margin-top:8px;font-size:13px;color:#A61E2A;font-weight:700}
+.toc{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 10px}
+.toc a{padding:11px 16px;font-size:15px;background:#fff;color:#0B0D0C;line-height:1.4;max-width:46em}
+.prose{background:#fff;padding:34px 44px;font-size:19px}
+.prose p{max-width:46em}
+.prose p{margin:0 0 1em}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:24px}
+.tile{background:#fff;padding:26px 28px;display:block;color:inherit}
+.tile b{display:block;font-size:19px;color:#A61E2A;margin-bottom:6px}
+.tile span{font-size:15px;color:#3c4442}
+.tile:hover{text-decoration:none;transform:translateY(-3px)}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:26px}
+.pers{margin:0;background:#fff}
+.pers img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.pers figcaption{padding:20px 22px 24px}
+.pers b{display:block;font-size:21px;font-weight:900;color:#0B0D0C}
+.pers span{display:block;margin-top:5px;font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:#A61E2A}
+@media(max-width:980px){.team{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.team{grid-template-columns:1fr}}
+.hit{background:#fff;padding:20px 24px;margin-bottom:16px}
+.hit>a{font-size:20px;font-weight:900}
+.hit p{margin:10px 0 0;font-size:16px;color:#3c4442;line-height:1.55}
+.hit p.en{color:#6d7876;font-style:italic}
+mark{background:#F6D9DC;color:#0B0D0C;padding:0 2px}
+#q{min-width:340px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+.big1{background:#fff;padding:30px 32px}
+.big1 b{display:block;font-size:46px;font-weight:900;color:#A61E2A;line-height:1.05;letter-spacing:-1px}
+.big1 span{display:block;margin-top:10px;font-size:17px;color:#3c4442}
+h2.sect{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#A61E2A;margin:44px 0 16px;font-weight:900}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.nm1{background:#fff;padding:22px 24px}
+.nm1 b{display:block;font-size:34px;font-weight:900;color:#0B0D0C;line-height:1.1;letter-spacing:-.5px}
+.nm1 span{display:block;margin-top:7px;font-size:15px;color:#3c4442;line-height:1.4}
+.nm1.zero b{color:#A61E2A;font-size:56px}
+@media(max-width:980px){.nums{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}}
+@media(max-width:620px){.nums{grid-template-columns:1fr}}
+.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:22px}
+.rule{background:#fff;padding:22px 24px 26px;position:relative}
+.rule b{display:block;font-size:58px;font-weight:900;line-height:1;color:#c3cecc;letter-spacing:-2px}
+.rule span{display:block;margin-top:10px;font-size:16px;line-height:1.4;color:#0B0D0C}
+.qlist{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.qblock{background:#fff;padding:24px 28px 26px}
+.qblock h3{margin:0 0 12px;font-size:17px;font-weight:900;color:#A61E2A;line-height:1.3}
+.qblock ul{margin:0;padding-left:20px}
+.qblock li{font-size:16px;line-height:1.5;margin-bottom:7px;color:#3c4442}
+@media(max-width:980px){.rules{grid-template-columns:repeat(2,1fr)}.qlist{grid-template-columns:1fr}}
+@media(max-width:620px){.rules{grid-template-columns:1fr}}
+footer.site{background:#0B0D0C;color:#D8E0DF;padding:48px 32px 56px;margin-top:50px}
+.foot-in{max-width:1136px;margin:0 auto}
+.foot-txt{margin:0 0 28px;font-size:15px;color:#9fadab;max-width:56em;line-height:1.55}
+.logos{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.logos span{background:#fff;padding:13px 18px;display:flex;align-items:center;height:86px}
+.logos img{display:block}
+.foot-nav{margin:26px 0 0;font-size:15px}
+@media(max-width:980px){.grid,.tiles{grid-template-columns:repeat(2,1fr)}.rec{grid-template-columns:1fr}}
+@media(max-width:620px){.grid,.tiles{grid-template-columns:1fr}.hero h1{font-size:34px}.top img{height:64px}}
+</style></head><body>
+<div class="top"><a href="../index.html"><img src="../../media/tamirlar-logo-dark.png" alt="Tamırlar"></a></div>
+<nav class="main"><ul>
+<li><a href="../razdel/o-proekte.html">About the project</a></li>
+<li><a href="../razdel/komanda.html">Project team</a></li>
+<li><a href="../index.html">Stories of the deportation</a></li>
+<li><a href="../razdel/o-deportacii.html">The deportation ▾</a>
+ <ul><li><a href="../razdel/o-deportacii.html">The deportation</a></li>
+     <li><a href="../razdel/deportaciya-v-cifrah.html">The deportation in numbers</a></li></ul></li>
+<li><a href="../poisk.html">Search</a></li>
+<li><a href="../svidetelstva.html">Setting it straight</a></li>
+<li><a href="../razdel/prinyat-uchastie.html">Take part</a></li>
+<li><a href="../razdel/kontakty.html">Contacts</a></li>
+<li class="lang first"><a href="../../ru/zapis/alime-abdullaeva.html">RU</a></li><li class="lang"><a class="on" href="../../en/zapis/alime-abdullaeva.html">EN</a></li></ul></nav>
+
+<div class="wrap">
+<p class="crumbs"><a href="../index.html">Tamırlar</a> → Stories of the deportation → Alime Abdullayeva</p>
+<h1 class="pg">Alime Abdullayeva</h1>
+<div class="rec">
+ <div><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/4tQwlQ3XZsQ?rel=0" allowfullscreen></iframe></div>
+ <p class="hint"><a href="https://www.youtube.com/watch?v=4tQwlQ3XZsQ" target="_blank">open on YouTube</a> · <a href="https://tamirlar.com/ru/%d0%b0%d0%bb%d0%b8%d0%bc%d0%b5-%d0%b0%d0%b1%d0%b4%d1%83%d0%bb%d0%bb%d0%b0%d0%b5%d0%b2%d0%b0/" target="_blank">original: tamirlar.com</a></p>
+ <p class="lead" style="margin-top:18px">Alima Abdullayeva’s life consists of losses. Deportation took away her home. Alime’s mother died in the first years of exile. After her return to Crimea, her husband also passed away. One by one the children died as well. Despite seemingly unbearable trials, Alime continues to live with the dream of seeing ripe grapes in her native Ay-Serez.</p></div>
+ <div class="cardbox"><div class="ttl">Record card</div><dl><dt>Year of birth</dt><dd>1931</dd><dt>Place of birth</dt><dd>Ay-Serez village, Sudak district</dd><dt>Deported from</dt><dd>Ay-Serez village, Sudak district</dd><dt>Age at deportation</dt><dd>13</dd><dt>Family at deportation</dt><dd>mother, brothers Ablyalim, Asan and younger Usein, and herself; father at the front</dd><dt>What they managed to take</dt><dd>a pillow, a blanket and a little food; she was not allowed to take a washbasin</dd><dt>Time in transit</dt><dd>does not remember — she was a child</dd><dt>Place of exile</dt><dd>a collective farm in Uzbekistan</dd><dt>Losses</dt><dd>mother died in 1947 aged 42; later both brothers and all her children died</dd><dt>Father</dt><dd>sent to Tula, delivered newspapers; returned only after the mother&#x27;s death</dd><dt>Return to Crimea</dt><dd>9 January 1991</dd><dt>What never happened</dt><dd>wanted to become a doctor; dreams of visiting Ay-Serez when the grapes ripen</dd><dt>Language of the interview</dt><dd>Crimean Tatar</dd></dl></div></div>
+<hr><h2>Full text</h2><div class="txt"><p>-My name is Alime. I was born in 1931. 
+-What village were you evicted from? 
+-From Ay-Serez. How many people were there? In your family. There were 4 of us in the family, no, 5, my mother, two brothers and me. My father was at war.  The war ended in 1945. In 1947, Dad was not returned. My father came back after my mother’s death. 
+-When you were deported, you were 13, right? 
+-I was 13 years old. What did you take with you that day? Did you manage to take something? 
+-We took one pillow and something else… in wartime they sewed things like this and put them on top.   I took this pillow, one brother took a blanket, the other took some groceries, and that’s how we went out.  We were not allowed to take anything. I said to my mom, «Mum, let’s close the door.» And she replied to me, «Leave it, honey.»  
+Then the basin… You need a basin to wash, she wanted to take it, and the soldier put a machine gun to her head and said: «You will not enter [the house]». So we walked from one end of the village to the other. We witnessed a lot.  
+-Were there a lot of people in the wagon? 
+-There were several families in the wagon, how many people there were, I don’t know, but there were several families. 
+-Food, was anything given to you? 
+-Yes, the food… They gave fish soup, but no one ate it. Many people poured it out to the animals. 
+-And how did you live? 
+-If you find something, you eat; if you don’t find it, you just don’t. 
+-Were there any dead people in the wagons? 
+-No, there were no dead people in our wagon.
+— How many days were you on the road? 
+-I don’t know how many days we were on the road, I was a kid, I was 13 years old.  
+-Were you the oldest child in the family? 
+-I was the youngest, and I had a little brother, Usein, who was younger than me, but he died early. I had two older brothers, they’re gone now… Ablyalim, Asan, I’m Alime, and even younger than me Usein, my dad was in the war. 
+-After you came to Uzbekistan, how did you live there? Where did they take you? 
+-We ended up at a collective farm. There was how to say…  They gave us hoes, and we can’t even lift them. How does a 13-year-old kid lift them? So we worked there. These Uzbeks sent all the men to war, only children and the elderly were left. And they had nothing. Nothing. These kids were so thin. So it was. That’s how we walked around, eating grass. Some people say the place where we lived was terrible, but I say it was a good place.  There was an old woman who had a big garden full of fruit: «You’re guests, go eat,» she told us. She didn’t invite her own people, but she let us in. The place where we lived was very nice. 
+-Were you given food, rations of any kind? Feeding?… 
+-No, no. If some food came to the collective farm, they cooked the food there as well. And there was food left at the bottom of the pot, one day it was given to someone, the next day to someone else, it gave strength.  Not all people can stand it, but women can. That’s how those days went by. It was snowy in the winter.  We used to go to the fields, and there were carrots and turnips planted. We pulled it out, cooked it, and ate it.   Then the brothers started working for a chairman, and we haven’t suffered since. If the chairman’s wife made scones, she always shared them with us. Where were the scones at that time? She cooked something and gave it to us… Then we didn’t suffer. 
+-How old was your mother when she died? 
+-Mom died in 1947, at the age of 42. She lived in exile for 3 years. Yes, my mother was 42 years old. 
+-What did she die of? 
+-In 1947 she died. I don’t know why, no one knows. How could we know diseases at that time? Now diseases, viruses say, i was impossible to figure out. 
+-And your brothers? 
+-The older brother died when he was 25. He already had a baby, just starting to crawl… That brother died.  The second brother had five children. Now they are dead. I’m the only one left in the family.  -What year did you say your father came back? 
+-I told you my father wasn’t allowed to come back. He got to Tula. He told me that he didn’t go to the mines, but was delivering newspapers.  Then dad took a vacation and came over. At the time we used to go to the commandant’s office and signed.  Then Dad went and signed us two years younger and was able to move after that. 
+— What year did you move to Crimea?
+— We moved to Crimea in 1991.  
+-From Uzbekistan, right? 
+-January 9, 1991.
+— Did you move to Zuya? 
+-No, not Zuya. We roamed like gypsies. If we go there, we can’t find an apartment, and if we go here, we can’t find one either.  
+-They didn’t sell it to you, did they? 
+-Yes. We couldn’t find. Then we took this piece of land and built a house here. My husband died about 20 years ago, and I have been living alone ever since. The children died young. Boys, girls, everyone. 
+-Your children? 
+-Yes, my children are all dead… Early. Zeineb, Ayse, Mustafa, the twins were. There were those who were never born. There’s nothing left. I am alone.  
+-How many children did you have? 
+-I had many children. No one left. I live alone. That house is like this big house. There is also a storage room.   
+— What dreams did you have as a child? What did you want to be? 
+-I wanted to be a doctor. A doctor. Then Emine says… It’s my brother’s eldest daughter. She gave birth to a child, he died at the age of 25.  She herself is alive, they come to see me. What did you want to be? — she asks. «A doctor,» I answer. «So you are a doctor,» she says. The cat’s leg was injured, one paw is missing, so it was all tangled up like a skein of thread. Caught it, and rescued it off with scissors. «You’re a doctor now,» she says. In the village, I pierced all the girls ‘ ears.  There’s nothing left now. And yet I try to move. I walk around the yard, around the house. I do what I need to do. 
+-What is Crimea to you? 
+-Crimea is the place where I was born. Place of birth. If I go to Ay-Serez… I really want to go to Ay-Serez. They take me away… And I say, it’s too late to take me away, I don’t have time to see anything.  The last time they wanted to take me early, but I couldn’t go. What can I do? Now I say, I would like to go during the period when the grapes ripen. I wish I could go and eat Ay-Serez grapes too. I really want to go to the village. And still I remember all the families that lived there. I was a child, but now I can say I forgot everything. Like this. 
+-Can you tell a poem or sing a song?  
+-I’m the first in such matters! That would be great! I’ll sing you one ilahi.</p></div>
+<hr><h2>Places in this account</h2><ul class="places"><li><a href="../selo/ay-serez.html">Ay Serez</a> <span style="color:#6b6459">→ Междуречье</span></li></ul>
+
+</div>
+<script>
+(function(){
+var q=new URLSearchParams(location.search).get('q'); if(!q) return;
+function stem(w){w=w.toLowerCase().replace(/\u0451/g,'\u0435');
+ if(/^[\u0430-\u044f-]+$/.test(w)){ if(w.length>5) w=w.replace(/(ами|ями|ого|ему|ому|ыми|ими|ях|ам|ям|ах|ов|ев|ью|ия|ии|ие|ей|ем|ом|ой|ую|юю|ые|ий|ым|им|ых|их)$/,'');
+ if(w.length>4) w=w.replace(/[аеийоуыьэюя]$/,''); }
+ else if(/^[a-z'-]+$/.test(w)){ if(w.length>5) w=w.replace(/(ing|ies|ed|es|s)$/,''); }
+ return w;}
+var ws=q.toLowerCase().split(/[^0-9a-z\u0430-\u044f'-]+/).filter(function(w){return w.length>1});
+if(!ws.length) return;
+var pat=ws.map(function(w){var st=stem(w); if(st.length<3) st=w;
+ return st.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+(/^[\u0430-\u044f-]+$/.test(w)?'[\u0430-\u044f]{0,4}':'[a-z]{0,3}')}).join('|');
+var rx=new RegExp('('+pat+')','gi');
+var first=null;
+['.txt','.cardbox','.lead'].forEach(function(sel){
+ document.querySelectorAll(sel).forEach(function(root){
+  var it=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),ns=[],n;
+  while(n=it.nextNode()) ns.push(n);
+  ns.forEach(function(node){
+   if(!rx.test(node.nodeValue)) return; rx.lastIndex=0;
+   var sp=document.createElement('span');
+   sp.innerHTML=node.nodeValue.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})
+     .replace(rx,'<mark>$1</mark>');
+   node.parentNode.replaceChild(sp,node);
+   if(!first) first=sp.querySelector('mark');
+  });
+ });
+});
+if(first) setTimeout(function(){first.scrollIntoView({block:'center'})},60);
+})();
+</script>
+<footer class="site"><div class="foot-in">
+<p class="foot-txt">The project is run by Fundacja Krymski Dom. The archive is being catalogued with the support of the Austrian Cultural Forum in Warsaw, Ukraine Office Austria, the Austrian Federal Ministry for European and International Affairs and the Austrian–Ukrainian Historians Commission, in cooperation with the Ukrainian Institute in Kyiv and the Crimean Tatar Studies Initiative.</p>
+<p class="foot-txt" style="margin-top:-18px">The paintings on this site are by Rustem Eminov, from the Deportation series (Unutma).</p>
+<div class="logos">
+<span><img src="../../media/krymski-dom-logo.png" alt="Krymski Dom" style="height:46px"></span>
+<span><img src="../../media/forum_austr_logo_trim.png" alt="Austriackie Forum Kultury" style="height:30px"></span>
+<span><img src="../../media/ukraine-office-austria_logo_black.svg" alt="Ukraine Office Austria" style="height:54px"></span>
+<span><img src="../../media/BMEIA_Logo_srgb_EN.svg" alt="BMEIA" style="height:54px"></span>
+<span><img src="../../media/OEUHK_logo_long_vertical.svg" alt="OEUHK" style="height:62px"></span>
+<span><img src="../../media/ukrainian-institute-logo-web.png" alt="Ukrainian Institute" style="height:38px"></span>
+<span><img src="../../media/inicjatywa-studiow-krymskotatarskich-hi.png" alt="Inicjatywa Studiow Krymskotatarskich" style="height:62px"></span>
+</div>
+<p class="foot-nav"><a href="mailto:kontakt@krymskidom.pl">kontakt@krymskidom.pl</a> · <a href="../index.html">Stories of the deportation</a> · <a href="../svidetelstva.html">Setting it straight</a></p>
+</div></footer></body></html>

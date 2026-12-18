@@ -1,0 +1,225 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fadme Gafarova — Tamırlar</title><style>*{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;color:#0B0D0C;background:#D8E0DF;line-height:1.6;font-size:17px}
+a{color:#A61E2A;text-decoration:none}a:hover{text-decoration:underline}
+img{max-width:100%}
+.top{padding:34px 32px 24px;display:flex;align-items:center;justify-content:center}
+.top img{height:112px;display:block}
+nav.main{background:#111413;position:sticky;top:0;z-index:50}
+nav.main ul{list-style:none;margin:0 auto;padding:0;max-width:1480px;display:flex;flex-wrap:wrap;justify-content:center;gap:0}
+nav.main li{position:relative}
+nav.main a{display:block;color:#D8E0DF;font-size:12px;letter-spacing:.8px;text-transform:uppercase;font-weight:500;padding:17px 11px;white-space:nowrap}
+nav.main a:hover{color:#fff;background:#A61E2A;text-decoration:none}
+nav.main a.on{color:#A61E2A}
+nav.main li.lang{margin-left:6px}
+nav.main li.lang.first{margin-left:28px;border-left:1px solid #2c3230;padding-left:10px}
+nav.main li.lang a{padding:17px 8px;letter-spacing:1.2px;color:#8b9693}
+nav.main li.lang a.on{color:#D8E0DF}
+nav.main a.on:hover{color:#fff}
+nav.main li ul{display:none;position:absolute;left:0;top:100%;background:#111413;min-width:260px;flex-direction:column;padding:6px 0;gap:0}
+nav.main li:hover ul{display:flex}
+nav.main li ul a{padding:11px 20px;letter-spacing:1.1px}
+.hero{position:relative;background:#0B0D0C center 40%/cover no-repeat;color:#fff;padding:120px 32px 110px;text-align:center;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(6,7,7,.34),rgba(6,7,7,.56))}
+.hero>*{position:relative}
+.hero h1{margin:0;font-size:54px;font-weight:900;letter-spacing:-.5px;color:#A61E2A;line-height:1.08;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hero p{margin:14px auto 0;max-width:40em;font-size:19px;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.hero .credit{position:absolute;right:16px;bottom:10px;margin:0;font-size:11px;letter-spacing:.6px;color:rgba(255,255,255,.45);text-shadow:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px 70px}
+.crumbs{font-size:12px;color:#6d7876;margin:26px 0 0;letter-spacing:1.4px;text-transform:uppercase}
+h1.pg{font-size:40px;margin:26px 0 10px;font-weight:900;letter-spacing:-.4px}
+h2{font-size:25px;margin:38px 0 14px;font-weight:900}
+.lead{font-size:19px;color:#3c4442;max-width:46em}
+.filters{background:#fff;padding:18px 22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:26px}
+.filters label{font-size:12px;letter-spacing:2px;color:#6d7876;margin-right:6px}
+.filters select{font:inherit;font-size:15px;padding:9px 12px;border:1px solid #cdd6d5;background:#fff;color:#0B0D0C;width:230px}
+.filters input{font:inherit;font-size:15px;padding:9px 12px;border:1px solid #cdd6d5;background:#fff;color:#0B0D0C}
+.filters input{min-width:260px;flex:1}
+.filters button{font:inherit;font-size:15px;background:none;border:0;color:#A61E2A;cursor:pointer}
+.count{font-size:12px;color:#6d7876;margin:20px 0;letter-spacing:1.6px;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:#fff;display:block;color:inherit;transition:transform .12s}
+.card .thumb{position:relative;aspect-ratio:16/9;background:#0B0D0C center/cover no-repeat}
+.card .thumb:after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:#A61E2A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23fff'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/22px no-repeat}
+.card .nm{position:absolute;left:0;bottom:0;right:0;padding:12px 16px;color:#fff;font-size:15px;letter-spacing:2px;text-transform:uppercase;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.card .b{padding:18px 20px 20px}
+.card h3{margin:0 0 8px;font-size:19px;color:#A61E2A}
+.card p{margin:0 0 6px;font-size:15px;color:#3c4442}
+.card:hover{transform:translateY(-3px)}
+.tag{display:inline-block;font-size:11px;letter-spacing:1px;text-transform:uppercase;padding:4px 10px;margin-top:10px;background:#D8E0DF;color:#3c4442}
+.rec{display:grid;grid-template-columns:1fr 350px;gap:30px;margin-top:14px}
+.player{aspect-ratio:16/9;background:#0B0D0C}
+.player iframe{width:100%;height:100%;border:0;display:block}
+.cardbox{background:#fff;padding:26px}
+.cardbox .ttl{font-size:12px;letter-spacing:2px;color:#A61E2A;margin-bottom:16px;text-transform:uppercase}
+.cardbox dt{font-size:13px;color:#6d7876;margin-top:14px}
+.cardbox dd{margin:2px 0 0;font-size:15px}
+.txt{max-width:44em;font-size:19px;background:#fff;padding:30px 36px}
+.txt p{margin:0 0 1em}
+hr{border:0;border-top:1px solid #b9c5c3;margin:44px 0 0}
+.hint{font-size:14px;color:#6d7876;margin-top:12px}
+.places{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:19px;margin:0;padding:0;list-style:none}
+.old{text-decoration:line-through;text-decoration-color:#A61E2A;text-decoration-thickness:3px}
+.big{font-size:54px;font-weight:900;margin:20px 0 2px;letter-spacing:-.6px}
+.ren{font-size:13px;letter-spacing:2px;color:#A61E2A;margin:8px 0 0;text-transform:uppercase}
+.cblock{margin:30px 0;background:#fff}
+.cblock>h3{background:#A61E2A;color:#fff;margin:0;padding:20px 28px;font-size:21px;line-height:1.35;font-weight:900}
+.cblock .sub2{background:#0B0D0C;margin:0;padding:14px 28px;font-size:15px;color:#D8E0DF}
+.cblock .body{padding:6px 28px 24px}
+.cblock .grp{font-size:12px;letter-spacing:2px;color:#A61E2A;margin:24px 0 0;text-transform:uppercase}
+.cnum{font-size:12px;letter-spacing:2px;color:#6d7876;padding:16px 28px 0;text-transform:uppercase}
+.wit{padding:18px 0;border-bottom:1px solid #e3e9e8}
+.wit:last-child{border-bottom:0}
+.wit p{margin:0;font-size:19px}
+.wit .who{display:block;margin-top:8px;font-size:13px;color:#A61E2A;font-weight:700}
+.toc{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 10px}
+.toc a{padding:11px 16px;font-size:15px;background:#fff;color:#0B0D0C;line-height:1.4;max-width:46em}
+.prose{background:#fff;padding:34px 44px;font-size:19px}
+.prose p{max-width:46em}
+.prose p{margin:0 0 1em}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:24px}
+.tile{background:#fff;padding:26px 28px;display:block;color:inherit}
+.tile b{display:block;font-size:19px;color:#A61E2A;margin-bottom:6px}
+.tile span{font-size:15px;color:#3c4442}
+.tile:hover{text-decoration:none;transform:translateY(-3px)}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:26px}
+.pers{margin:0;background:#fff}
+.pers img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.pers figcaption{padding:20px 22px 24px}
+.pers b{display:block;font-size:21px;font-weight:900;color:#0B0D0C}
+.pers span{display:block;margin-top:5px;font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:#A61E2A}
+@media(max-width:980px){.team{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.team{grid-template-columns:1fr}}
+.hit{background:#fff;padding:20px 24px;margin-bottom:16px}
+.hit>a{font-size:20px;font-weight:900}
+.hit p{margin:10px 0 0;font-size:16px;color:#3c4442;line-height:1.55}
+.hit p.en{color:#6d7876;font-style:italic}
+mark{background:#F6D9DC;color:#0B0D0C;padding:0 2px}
+#q{min-width:340px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+.big1{background:#fff;padding:30px 32px}
+.big1 b{display:block;font-size:46px;font-weight:900;color:#A61E2A;line-height:1.05;letter-spacing:-1px}
+.big1 span{display:block;margin-top:10px;font-size:17px;color:#3c4442}
+h2.sect{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#A61E2A;margin:44px 0 16px;font-weight:900}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.nm1{background:#fff;padding:22px 24px}
+.nm1 b{display:block;font-size:34px;font-weight:900;color:#0B0D0C;line-height:1.1;letter-spacing:-.5px}
+.nm1 span{display:block;margin-top:7px;font-size:15px;color:#3c4442;line-height:1.4}
+.nm1.zero b{color:#A61E2A;font-size:56px}
+@media(max-width:980px){.nums{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}}
+@media(max-width:620px){.nums{grid-template-columns:1fr}}
+.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:22px}
+.rule{background:#fff;padding:22px 24px 26px;position:relative}
+.rule b{display:block;font-size:58px;font-weight:900;line-height:1;color:#c3cecc;letter-spacing:-2px}
+.rule span{display:block;margin-top:10px;font-size:16px;line-height:1.4;color:#0B0D0C}
+.qlist{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.qblock{background:#fff;padding:24px 28px 26px}
+.qblock h3{margin:0 0 12px;font-size:17px;font-weight:900;color:#A61E2A;line-height:1.3}
+.qblock ul{margin:0;padding-left:20px}
+.qblock li{font-size:16px;line-height:1.5;margin-bottom:7px;color:#3c4442}
+@media(max-width:980px){.rules{grid-template-columns:repeat(2,1fr)}.qlist{grid-template-columns:1fr}}
+@media(max-width:620px){.rules{grid-template-columns:1fr}}
+footer.site{background:#0B0D0C;color:#D8E0DF;padding:48px 32px 56px;margin-top:50px}
+.foot-in{max-width:1136px;margin:0 auto}
+.foot-txt{margin:0 0 28px;font-size:15px;color:#9fadab;max-width:56em;line-height:1.55}
+.logos{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.logos span{background:#fff;padding:13px 18px;display:flex;align-items:center;height:86px}
+.logos img{display:block}
+.foot-nav{margin:26px 0 0;font-size:15px}
+@media(max-width:980px){.grid,.tiles{grid-template-columns:repeat(2,1fr)}.rec{grid-template-columns:1fr}}
+@media(max-width:620px){.grid,.tiles{grid-template-columns:1fr}.hero h1{font-size:34px}.top img{height:64px}}
+</style></head><body>
+<div class="top"><a href="../index.html"><img src="../../media/tamirlar-logo-dark.png" alt="Tamırlar"></a></div>
+<nav class="main"><ul>
+<li><a href="../razdel/o-proekte.html">About the project</a></li>
+<li><a href="../razdel/komanda.html">Project team</a></li>
+<li><a href="../index.html">Stories of the deportation</a></li>
+<li><a href="../razdel/o-deportacii.html">The deportation ▾</a>
+ <ul><li><a href="../razdel/o-deportacii.html">The deportation</a></li>
+     <li><a href="../razdel/deportaciya-v-cifrah.html">The deportation in numbers</a></li></ul></li>
+<li><a href="../poisk.html">Search</a></li>
+<li><a href="../svidetelstva.html">Setting it straight</a></li>
+<li><a href="../razdel/prinyat-uchastie.html">Take part</a></li>
+<li><a href="../razdel/kontakty.html">Contacts</a></li>
+<li class="lang first"><a href="../../ru/zapis/fadme-gafarova.html">RU</a></li><li class="lang"><a class="on" href="../../en/zapis/fadme-gafarova.html">EN</a></li></ul></nav>
+
+<div class="wrap">
+<p class="crumbs"><a href="../index.html">Tamırlar</a> → Stories of the deportation → Fadme Gafarova</p>
+<h1 class="pg">Fadme Gafarova</h1>
+<div class="rec">
+ <div><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/3JwrYI2IJL8?rel=0" allowfullscreen></iframe></div>
+ <p class="hint"><a href="https://www.youtube.com/watch?v=3JwrYI2IJL8" target="_blank">open on YouTube</a> · <a href="https://tamirlar.com/ru/фадьме-гафарова-2/" target="_blank">original: tamirlar.com</a></p>
+ <p class="lead" style="margin-top:18px">Fadme Gafarova remembers with pain the first years of life in exile that took her father away. He starved to death. She, a first-grade student, was hit on the head with pointers at school, called “traitor”. Despite everything, Fadme Gafarova kept love in her heart, raised her children and returned to her Homeland</p></div>
+ <div class="cardbox"><div class="ttl">Record card</div><dl><dt>Place of birth</dt><dd><a href="../selo/kutlak.html">Qutlaq</a> village, Sudak district</dd><dt>Age at deportation</dt><dd>6</dd><dt>Deported from</dt><dd><a href="../selo/kutlak.html">Qutlaq</a> village, Sudak district</dd><dt>Family at deportation</dt><dd>mother, two sisters (Sebba, Atche) and brother Ğafar; father Ablyamit in the labour army</dd><dt>Time to pack</dt><dd>15 minutes, at four in the morning</dd><dt>Round-up of the village</dt><dd>in the cemetery, beside the school, with a machine gun trained on the people</dd><dt>Loading station</dt><dd>Simferopol</dd><dt>Time in transit</dt><dd>18 days</dd><dt>Place of exile</dt><dd>Molotov collective farm, then Palvantash settlement (Uzbekistan)</dd><dt>Losses</dt><dd>her father died of hunger a year after they arrived</dd><dt>At school</dt><dd>teachers struck the children on the head with pointers and called them traitors and bought-off Tatars</dd><dt>Return to Crimea</dt><dd>the 1990s</dd><dt>Language of the interview</dt><dd>Crimean Tatar</dd></dl></div></div>
+<hr><h2>Full text</h2><div class="txt"><p>My name is Fadme. Gafarova Fadme. I lived in the Sudak district in the village of Kutlak.  When the war started, I was six years old. The Germans attacked our homes.  My sisters… I had two sisters and one brother. When the Germans saw my sisters… My mother hid them. Until the Germans left, they stood on the stairs in the yard in a deep well. The Germans were looking for my sisters and even wanted to kill us.  Three Germans came to see us. One was tall, and his head was bandaged. And the two younger ones. When they came to our house looking for my sisters, the younger ones told us to get the baby out of there. My late mother hugged me, and when we went 12 steps down, this German started shooting at us behind.   But he didn’t hit us. However, there was a lot of dust around.  Mom started screaming to her husband’s brothers, «Come! Save us! Take the baby, I can’t go anymore!» Then my uncle picked me up. So these Germans left, I vaguely remember, but they must have left. After these events, when we came to Uzbekistan, when I went out to play, if my mother said,  that someone with bandaged head was walking towards, I was terrified.  2 soldiers came to us at 4 o’clock in the morning and said they would give us 15 minutes. I had 2 sisters, a mother, and a brother. Everyone took a little bag. And my mother took me in her arms. In the cemetery… Sebba, the eldest sister — Sebba, the second — Atche, and brother Ghafar. Mom, dad was in the labor army, dad was not there. We were taken to the cemetery. There was a cemetery. I was little. I had dolls on my hands made by my mother, such ugly dolls. They were in my hands. And we were being led to the cemetery, all crying, thinking we were being led to the shooting. There was school, and there was a machine gun. It was aimed at the Crimean Tatars. If somebody had tried to escape, they’d have shoot. The whole village was gathered. There were no men there. Grandmothers, children, grandfathers. And then the cars came.  At that moment, my brother was lost. He was fast. He wasn’t there. Everyone was put in cars, but my brother was not there.  My mother began to wail: «Oh oh, my God!” Then it turned out he was in one of the cars. He went, too.  This car was going after ours. We were taken to Simferopol and loaded into the carriages there.  There, too, everyone was crying and moaning. Someone loses a child, someone a mother. That’s how everyone was loaded…  
+ -How did the soldiers treat you? How were you looked after? 
+ -How could they? They looked rough. Those who didn’t get on the wagons were pushed with buttstocks.   
+We had no food, no bread, nothing. How many days we were hungry.  The people on the train, those who took the bread with them, divided it among children of our age and gave it to them. No one else was getting food. After 2 days of travel they started to give us fish soup. There was no meat, just bones. The soup from the bones of fish. That’s how we got to Uzbekistan. 
+ -On the way, were there any dead on the way? 
+ -There were dead people on the way, Ayshe. They were thrown out along the way of the train.  Children were dying, old men were dying, there were those who were sick. They were dying, too.  Even though I was a kid, I know all that. We came to Uzbekistan. Hunger, poverty. We were on the road for 18 days. In the end, we were brought in. And then everyone was scattered somewhere.  We got into the Molotov collective farm. We lived in Molotov’s collective farm for a year.  My sister Sebba had a dowry: gold, woolen scarves, beautiful dresses. We exchanged them for one bowl of sorghum, then cooked and so lived. Sebba’s fiance did not return. 4 brothers all died in the war. We sold her dowry, exchanged it for a sorghum bowl… This sorghum was prepared once a day. No salt, no oil. And so our days passed. When we arrived in Uzbekistan, we were immediately taken to the Molotov collective farm. We lived there for a year.  We ran out of all the supplies we had. There’s nothing left. My father died a year later. He didn’t take these soups out of sorghum and Uzbek water. Although he was quite a big man. His galoshes even had a nickname. «Galoshes of uncle Ablyamit, in which a puppy was born”  — such a nickname was in the village of Kutlak.  My father starved to death. Even though I was a six-year-old, I crawled on all fours. There was no food. My late mother collected grass, boiled it, cooked it, she squeezed it and made little scones for me. If I ate those scones, I could walk till lunch. And in the afternoon, I was exhausted, I couldn’t walk. That’s how we lived. Dad died. Then my sisters grew up. They heard that Palvantash was going to be opened, that there was Palvantash, my brother, even though he was 14, got a job there. Then, after Dad died, we went to Palvantash. The Uzbeks didn’t give us anything, thinking we were Russians. There were no houses where we went. It was all overgrown with reeds.  Our people started to work, started to be given a little bread. The Uzbeks didn’t give us anything, thinking we were Russians. Then the sisters started working and getting bread by cards. My brother, sisters, and mother went to the commandant’s office every month to register.  When they went to the commandant’s office, both the sisters and Mom cried.  «Traitors», «Tatar dogs», «Where did you come from? Tatar dogs…» That’s the kind of horrible things they told us. But we survived anyway. What did you dream about when you were young? What were your hopes? When I was a kid, I was already in the first grade, the teachers told us that we were «traitors» and beat us with pointers.   Where else to study? We had no clothes on. You go to school, and there the teachers hit you on the head with pointers. They called us «corrupt Tatars», the Russians were there too. The Uzbeks and Russians called us «corrupt Tatars». If you say something wrong, they hit you on the head with pointers. How to learn like this? Learn what? When winter came, I was in the first grade. There was a stadium on the way. When I went there, I was wearing only a dress, snow up to my knees. And on my feet were torn galoshes — I went to school like that. And I had a bag in my hand — my mother made it for me. One woman, I don’t know who she was… I froze in this stadium, and  I still had a long way to go to school. And this woman, I don’t remember who she was, took me by the hand and took me to school, I was wearing only a chintz dress. How was I supposed to learn, what could I become? So my sisters worked and stood in line for small pieces of black bread. Did you remember Crimea a lot? Ah, my mother… My mother always had the key to her trunk in her pocket. She imagined going back and opening her trunk. My mother died at the age of 80. Dad died early, from hunger. My dad couldn’t stand those hungry years. He was a big man. People called him «Ablymit Big man.» When did you get married? Where did you work? Tell me about it. I got married when I was 18. At the time, there were no people who knew what love was. My sisters got married. Mom said, «This guy’s an oilman, gets paid. You’ll marry, you won’t be hungry anymore.» What kind of love could we talk about at the time, Ayshe? Was he from Kutlak too? He was from Alushta, very handsome. What village was he from? Kenjaliyev Seyar, Seyar is the son of Abduraman. From Kuru-Ozen. When I saw Seyar there, I ran away from him, embarrassed. My mother married me off with the words: «You will be fed, you will not starve.» That’s how we got married, had children. I gave birth to five children, thank God. All alive and well. Did you really want to come back? Of course, I wanted to go back to Crimea, wanted to see the places my mother told me about. My mother never saw Crimea again. My brother would have brought my mother, but my mother couldn’t take the plane or the train. That’s why my mother never saw it again. All she asked was to bring her the stones from our yard. My brother, if he went, brought stones and put them in my mother’s hands. So my mother stayed in Uzbekistan. We came in the ’90s. My eldest son came here and bought a house, we all came to him. I have 12 grandchildren, 13 great-grandchildren now. Thank God, thank God! Let it be so for everyone, let everyone reach this age. I’m 80 years old now. Let everyone see these years. Children, grandchildren. I ask God day and night. Amin. Amin, Allah. I was the youngest daughter. Of course, my mother loved me very much.  
+  Then, I remember a song. My mother sang 
+«Oh, Fadime.» Shall I sing now? 
+ Ah, Fadimem, 
+come out of the gorge, 
+show me where the road is? 
+ I will show you the way 
+and be your companion. 
+ Ah, my Fadime, why, why?
+ I don’t have a dress, that’s why. 
+ I’ll buy you a dress 
+and I will be the buttons on it. 
+ Ah, my Fadime, why, why?
+ I don’t have a dress, that’s why. 
+ I’ll buy you a dress 
+and I will be the buttons on it. 
+ With love.</p></div>
+<hr><h2>Places in this account</h2><ul class="places"><li><a href="../selo/kutlak.html">Qutlaq</a> <span style="color:#6b6459">→ Веселое</span></li></ul>
+<hr><h2>This account refutes</h2><p><a href="../svidetelstva.html#c2">People were given time to pack</a> · <a href="../svidetelstva.html#c3">The deportees were given decent conditions</a> · <a href="../svidetelstva.html#c4">It was a resettlement — people were free to return</a> · <a href="../svidetelstva.html#c5">In exile they were taken in, the locals helped — nothing terrible happened</a> · <a href="../svidetelstva.html#c6">Their property was inventoried, and they were promised compensation for what they left behind</a></p>
+</div>
+<script>
+(function(){
+var q=new URLSearchParams(location.search).get('q'); if(!q) return;
+function stem(w){w=w.toLowerCase().replace(/\u0451/g,'\u0435');
+ if(/^[\u0430-\u044f-]+$/.test(w)){ if(w.length>5) w=w.replace(/(ами|ями|ого|ему|ому|ыми|ими|ях|ам|ям|ах|ов|ев|ью|ия|ии|ие|ей|ем|ом|ой|ую|юю|ые|ий|ым|им|ых|их)$/,'');
+ if(w.length>4) w=w.replace(/[аеийоуыьэюя]$/,''); }
+ else if(/^[a-z'-]+$/.test(w)){ if(w.length>5) w=w.replace(/(ing|ies|ed|es|s)$/,''); }
+ return w;}
+var ws=q.toLowerCase().split(/[^0-9a-z\u0430-\u044f'-]+/).filter(function(w){return w.length>1});
+if(!ws.length) return;
+var pat=ws.map(function(w){var st=stem(w); if(st.length<3) st=w;
+ return st.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+(/^[\u0430-\u044f-]+$/.test(w)?'[\u0430-\u044f]{0,4}':'[a-z]{0,3}')}).join('|');
+var rx=new RegExp('('+pat+')','gi');
+var first=null;
+['.txt','.cardbox','.lead'].forEach(function(sel){
+ document.querySelectorAll(sel).forEach(function(root){
+  var it=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),ns=[],n;
+  while(n=it.nextNode()) ns.push(n);
+  ns.forEach(function(node){
+   if(!rx.test(node.nodeValue)) return; rx.lastIndex=0;
+   var sp=document.createElement('span');
+   sp.innerHTML=node.nodeValue.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})
+     .replace(rx,'<mark>$1</mark>');
+   node.parentNode.replaceChild(sp,node);
+   if(!first) first=sp.querySelector('mark');
+  });
+ });
+});
+if(first) setTimeout(function(){first.scrollIntoView({block:'center'})},60);
+})();
+</script>
+<footer class="site"><div class="foot-in">
+<p class="foot-txt">The project is run by Fundacja Krymski Dom. The archive is being catalogued with the support of the Austrian Cultural Forum in Warsaw, Ukraine Office Austria, the Austrian Federal Ministry for European and International Affairs and the Austrian–Ukrainian Historians Commission, in cooperation with the Ukrainian Institute in Kyiv and the Crimean Tatar Studies Initiative.</p>
+<p class="foot-txt" style="margin-top:-18px">The paintings on this site are by Rustem Eminov, from the Deportation series (Unutma).</p>
+<div class="logos">
+<span><img src="../../media/krymski-dom-logo.png" alt="Krymski Dom" style="height:46px"></span>
+<span><img src="../../media/forum_austr_logo_trim.png" alt="Austriackie Forum Kultury" style="height:30px"></span>
+<span><img src="../../media/ukraine-office-austria_logo_black.svg" alt="Ukraine Office Austria" style="height:54px"></span>
+<span><img src="../../media/BMEIA_Logo_srgb_EN.svg" alt="BMEIA" style="height:54px"></span>
+<span><img src="../../media/OEUHK_logo_long_vertical.svg" alt="OEUHK" style="height:62px"></span>
+<span><img src="../../media/ukrainian-institute-logo-web.png" alt="Ukrainian Institute" style="height:38px"></span>
+<span><img src="../../media/inicjatywa-studiow-krymskotatarskich-hi.png" alt="Inicjatywa Studiow Krymskotatarskich" style="height:62px"></span>
+</div>
+<p class="foot-nav"><a href="mailto:kontakt@krymskidom.pl">kontakt@krymskidom.pl</a> · <a href="../index.html">Stories of the deportation</a> · <a href="../svidetelstva.html">Setting it straight</a></p>
+</div></footer></body></html>
