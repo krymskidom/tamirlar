@@ -1,0 +1,215 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Джелял Челебиев — Tamırlar</title><style>*{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;color:#0B0D0C;background:#D8E0DF;line-height:1.6;font-size:17px}
+a{color:#A61E2A;text-decoration:none}a:hover{text-decoration:underline}
+img{max-width:100%}
+.top{padding:34px 32px 24px;display:flex;align-items:center;justify-content:center}
+.top img{height:112px;display:block}
+nav.main{background:#111413;position:sticky;top:0;z-index:50}
+nav.main ul{list-style:none;margin:0 auto;padding:0;max-width:1480px;display:flex;flex-wrap:wrap;justify-content:center;gap:0}
+nav.main li{position:relative}
+nav.main a{display:block;color:#D8E0DF;font-size:12px;letter-spacing:.8px;text-transform:uppercase;font-weight:500;padding:17px 11px;white-space:nowrap}
+nav.main a:hover{color:#fff;background:#A61E2A;text-decoration:none}
+nav.main a.on{color:#A61E2A}
+nav.main li.lang{margin-left:6px}
+nav.main li.lang.first{margin-left:28px;border-left:1px solid #2c3230;padding-left:10px}
+nav.main li.lang a{padding:17px 8px;letter-spacing:1.2px;color:#8b9693}
+nav.main li.lang a.on{color:#D8E0DF}
+nav.main a.on:hover{color:#fff}
+nav.main li ul{display:none;position:absolute;left:0;top:100%;background:#111413;min-width:260px;flex-direction:column;padding:6px 0;gap:0}
+nav.main li:hover ul{display:flex}
+nav.main li ul a{padding:11px 20px;letter-spacing:1.1px}
+.hero{position:relative;background:#0B0D0C center 40%/cover no-repeat;color:#fff;padding:120px 32px 110px;text-align:center;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(6,7,7,.34),rgba(6,7,7,.56))}
+.hero>*{position:relative}
+.hero h1{margin:0;font-size:54px;font-weight:900;letter-spacing:-.5px;color:#A61E2A;line-height:1.08;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hero p{margin:14px auto 0;max-width:40em;font-size:19px;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.hero .credit{position:absolute;right:16px;bottom:10px;margin:0;font-size:11px;letter-spacing:.6px;color:rgba(255,255,255,.45);text-shadow:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px 70px}
+.crumbs{font-size:12px;color:#6d7876;margin:26px 0 0;letter-spacing:1.4px;text-transform:uppercase}
+h1.pg{font-size:40px;margin:26px 0 10px;font-weight:900;letter-spacing:-.4px}
+h2{font-size:25px;margin:38px 0 14px;font-weight:900}
+.lead{font-size:19px;color:#3c4442;max-width:46em}
+.filters{background:#fff;padding:18px 22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:26px}
+.filters label{font-size:12px;letter-spacing:2px;color:#6d7876;margin-right:6px}
+.filters select{font:inherit;font-size:15px;padding:9px 12px;border:1px solid #cdd6d5;background:#fff;color:#0B0D0C;width:230px}
+.filters input{font:inherit;font-size:15px;padding:9px 12px;border:1px solid #cdd6d5;background:#fff;color:#0B0D0C}
+.filters input{min-width:260px;flex:1}
+.filters button{font:inherit;font-size:15px;background:none;border:0;color:#A61E2A;cursor:pointer}
+.count{font-size:12px;color:#6d7876;margin:20px 0;letter-spacing:1.6px;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:#fff;display:block;color:inherit;transition:transform .12s}
+.card .thumb{position:relative;aspect-ratio:16/9;background:#0B0D0C center/cover no-repeat}
+.card .thumb:after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:#A61E2A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23fff'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/22px no-repeat}
+.card .nm{position:absolute;left:0;bottom:0;right:0;padding:12px 16px;color:#fff;font-size:15px;letter-spacing:2px;text-transform:uppercase;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.card .b{padding:18px 20px 20px}
+.card h3{margin:0 0 8px;font-size:19px;color:#A61E2A}
+.card p{margin:0 0 6px;font-size:15px;color:#3c4442}
+.card:hover{transform:translateY(-3px)}
+.tag{display:inline-block;font-size:11px;letter-spacing:1px;text-transform:uppercase;padding:4px 10px;margin-top:10px;background:#D8E0DF;color:#3c4442}
+.rec{display:grid;grid-template-columns:1fr 350px;gap:30px;margin-top:14px}
+.player{aspect-ratio:16/9;background:#0B0D0C}
+.player iframe{width:100%;height:100%;border:0;display:block}
+.cardbox{background:#fff;padding:26px}
+.cardbox .ttl{font-size:12px;letter-spacing:2px;color:#A61E2A;margin-bottom:16px;text-transform:uppercase}
+.cardbox dt{font-size:13px;color:#6d7876;margin-top:14px}
+.cardbox dd{margin:2px 0 0;font-size:15px}
+.txt{max-width:44em;font-size:19px;background:#fff;padding:30px 36px}
+.txt p{margin:0 0 1em}
+hr{border:0;border-top:1px solid #b9c5c3;margin:44px 0 0}
+.hint{font-size:14px;color:#6d7876;margin-top:12px}
+.places{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:19px;margin:0;padding:0;list-style:none}
+.old{text-decoration:line-through;text-decoration-color:#A61E2A;text-decoration-thickness:3px}
+.big{font-size:54px;font-weight:900;margin:20px 0 2px;letter-spacing:-.6px}
+.ren{font-size:13px;letter-spacing:2px;color:#A61E2A;margin:8px 0 0;text-transform:uppercase}
+.cblock{margin:30px 0;background:#fff}
+.cblock>h3{background:#A61E2A;color:#fff;margin:0;padding:20px 28px;font-size:21px;line-height:1.35;font-weight:900}
+.cblock .sub2{background:#0B0D0C;margin:0;padding:14px 28px;font-size:15px;color:#D8E0DF}
+.cblock .body{padding:6px 28px 24px}
+.cblock .grp{font-size:12px;letter-spacing:2px;color:#A61E2A;margin:24px 0 0;text-transform:uppercase}
+.cnum{font-size:12px;letter-spacing:2px;color:#6d7876;padding:16px 28px 0;text-transform:uppercase}
+.wit{padding:18px 0;border-bottom:1px solid #e3e9e8}
+.wit:last-child{border-bottom:0}
+.wit p{margin:0;font-size:19px}
+.wit .who{display:block;margin-top:8px;font-size:13px;color:#A61E2A;font-weight:700}
+.toc{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 10px}
+.toc a{padding:11px 16px;font-size:15px;background:#fff;color:#0B0D0C;line-height:1.4;max-width:46em}
+.prose{background:#fff;padding:34px 44px;font-size:19px}
+.prose p{max-width:46em}
+.prose p{margin:0 0 1em}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:24px}
+.tile{background:#fff;padding:26px 28px;display:block;color:inherit}
+.tile b{display:block;font-size:19px;color:#A61E2A;margin-bottom:6px}
+.tile span{font-size:15px;color:#3c4442}
+.tile:hover{text-decoration:none;transform:translateY(-3px)}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:26px}
+.pers{margin:0;background:#fff}
+.pers img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.pers figcaption{padding:20px 22px 24px}
+.pers b{display:block;font-size:21px;font-weight:900;color:#0B0D0C}
+.pers span{display:block;margin-top:5px;font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:#A61E2A}
+@media(max-width:980px){.team{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.team{grid-template-columns:1fr}}
+.hit{background:#fff;padding:20px 24px;margin-bottom:16px}
+.hit>a{font-size:20px;font-weight:900}
+.hit p{margin:10px 0 0;font-size:16px;color:#3c4442;line-height:1.55}
+.hit p.en{color:#6d7876;font-style:italic}
+mark{background:#F6D9DC;color:#0B0D0C;padding:0 2px}
+#q{min-width:340px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+.big1{background:#fff;padding:30px 32px}
+.big1 b{display:block;font-size:46px;font-weight:900;color:#A61E2A;line-height:1.05;letter-spacing:-1px}
+.big1 span{display:block;margin-top:10px;font-size:17px;color:#3c4442}
+h2.sect{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#A61E2A;margin:44px 0 16px;font-weight:900}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.nm1{background:#fff;padding:22px 24px}
+.nm1 b{display:block;font-size:34px;font-weight:900;color:#0B0D0C;line-height:1.1;letter-spacing:-.5px}
+.nm1 span{display:block;margin-top:7px;font-size:15px;color:#3c4442;line-height:1.4}
+.nm1.zero b{color:#A61E2A;font-size:56px}
+@media(max-width:980px){.nums{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}}
+@media(max-width:620px){.nums{grid-template-columns:1fr}}
+.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:22px}
+.rule{background:#fff;padding:22px 24px 26px;position:relative}
+.rule b{display:block;font-size:58px;font-weight:900;line-height:1;color:#c3cecc;letter-spacing:-2px}
+.rule span{display:block;margin-top:10px;font-size:16px;line-height:1.4;color:#0B0D0C}
+.qlist{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.qblock{background:#fff;padding:24px 28px 26px}
+.qblock h3{margin:0 0 12px;font-size:17px;font-weight:900;color:#A61E2A;line-height:1.3}
+.qblock ul{margin:0;padding-left:20px}
+.qblock li{font-size:16px;line-height:1.5;margin-bottom:7px;color:#3c4442}
+@media(max-width:980px){.rules{grid-template-columns:repeat(2,1fr)}.qlist{grid-template-columns:1fr}}
+@media(max-width:620px){.rules{grid-template-columns:1fr}}
+footer.site{background:#0B0D0C;color:#D8E0DF;padding:48px 32px 56px;margin-top:50px}
+.foot-in{max-width:1136px;margin:0 auto}
+.foot-txt{margin:0 0 28px;font-size:15px;color:#9fadab;max-width:56em;line-height:1.55}
+.logos{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.logos span{background:#fff;padding:13px 18px;display:flex;align-items:center;height:86px}
+.logos img{display:block}
+.foot-nav{margin:26px 0 0;font-size:15px}
+@media(max-width:980px){.grid,.tiles{grid-template-columns:repeat(2,1fr)}.rec{grid-template-columns:1fr}}
+@media(max-width:620px){.grid,.tiles{grid-template-columns:1fr}.hero h1{font-size:34px}.top img{height:64px}}
+</style></head><body>
+<div class="top"><a href="../index.html"><img src="../../media/tamirlar-logo-dark.png" alt="Tamırlar"></a></div>
+<nav class="main"><ul>
+<li><a href="../razdel/o-proekte.html">О проекте</a></li>
+<li><a href="../razdel/komanda.html">Команда проекта</a></li>
+<li><a href="../index.html">Истории депортации</a></li>
+<li><a href="../razdel/o-deportacii.html">О депортации ▾</a>
+ <ul><li><a href="../razdel/o-deportacii.html">О депортации</a></li>
+     <li><a href="../razdel/deportaciya-v-cifrah.html">Депортация в цифрах</a></li></ul></li>
+<li><a href="../poisk.html">Поиск</a></li>
+<li><a href="../svidetelstva.html">Опровержение</a></li>
+<li><a href="../razdel/prinyat-uchastie.html">Принять участие</a></li>
+<li><a href="../razdel/kontakty.html">Контакты</a></li>
+<li class="lang first"><a class="on" href="../../ru/zapis/dzhelyal-chelebiev.html">RU</a></li><li class="lang"><a href="../../en/zapis/dzhelyal-chelebiev.html">EN</a></li></ul></nav>
+
+<div class="wrap">
+<p class="crumbs"><a href="../index.html">Tamırlar</a> → Истории депортации → Джелял Челебиев</p>
+<h1 class="pg">Джелял Челебиев</h1>
+<div class="rec">
+ <div><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/avOtlfitY2w?rel=0" allowfullscreen></iframe></div>
+ <p class="hint"><a href="https://www.youtube.com/watch?v=avOtlfitY2w" target="_blank">открыть на YouTube</a> · <a href="https://tamirlar.com/ru/%d0%b4%d0%b6%d0%b5%d0%bb%d1%8f%d0%bb-%d1%87%d0%b5%d0%bb%d0%b5%d0%b1%d0%b8%d0%b5%d0%b2/" target="_blank">оригинал: tamirlar.com</a></p>
+ <p class="lead" style="margin-top:18px">Джелял Челебиев прошёл сложный путь сначала в ссылку, потом домой. Его выселяли из Крыма не только в 44-м. Но ещё много раз после попытки вернуться домой. Но это не помешало ему оставаться верным своему жизненному кредо. Он говорил всем, кто его выселял: “Из Крыма я не уеду, это моя земля, я там буду жить”. И каждый раз возвращался.</p></div>
+ <div class="cardbox"><div class="ttl">Карточка</div><dl><dt>Род</dt><dd>Булгъакъ</dd><dt>Место рождения</dt><dd>город <a href="../selo/kefe.html">Кефе</a> (Феодосия)</dd><dt>Откуда выселили</dt><dd>город <a href="../selo/kefe.html">Кефе</a> (Феодосия)</dd><dt>Возраст при депортации</dt><dd>11 лет</dd><dt>Семья при выселении</dt><dd>одиннадцать человек; мать Зияде Булгъакъ, отец Смедля Челебиев, брат Билял 15 лет</dd><dt>Разлучённые</dt><dd>старшая сестра осталась в Симферополе вместе с артистами</dd><dt>В вагоне</dt><dd>двери заперты, воды нет; умерших отдавали охране на остановках</dd><dt>Место ссылки</dt><dd>Ярославская область, затем Костромская область, бараки; позже Фергана</dd><dt>Образование</dt><dd>сельскохозяйственный институт в Ташкенте, инженер-механизатор</dd><dt>Национальное движение</dt><dd>участник; вырабатывал принципы движения, чтобы людей не репрессировали</dd><dt>Возвращение в Крым</dt><dd>купил дом в селе <a href="../selo/toben-saray.html">Тобен-Сарай</a> Карасубазарского района</dd><dt>Попытки возвращения</dt><dd>выселяли из Тобен-Сарая пять раз, каждый раз с изъятием имущества; 12 лет жил на вокзалах</dd><dt>Язык записи</dt><dd>крымскотатарский</dd></dl></div></div>
+<hr><h2>Полный текст</h2><div class="txt"><p>— Челебиев Джелял Булгъакъ. Булгъакъ — это родовое название, древнее родовое название. Возраст — 87 лет мне. Я родился в городе Кефе. Кефинский народ… Кефе — это большой населенный пункт, город. Там было много крымских татар.
+— Какой был состав семьи на момент депортации?
+— Во время депортации, да?
+— Да, сколько вас было человек в семье?
+— Семья была у нас большая. Нас было 11 человек.
+— В вагоне были ли вода, еда? Сколько человек было?
+— Что я хотел сказать, вагон был полон крымскими татарами. Даже присесть, прилечь места не хватало. Там были полки, сделали полки. И на них сидели люди, и внизу сидели. Вагон был полный. Самое сложное — это была ситуация с водой. Люди хотя пить, но воды нет. Охранники, как только вагон начал движение, захлопнули двери, двери вагона. Сидим взаперти. Только маленькие такие окошки были. И люди, чтобы вдохнуть воздух, тянули головы к этим окнам, старались подойти поближе к окошку. Воздух там был очень плохой. Там же условий не было никаких. В углу вагона, с краю, сделав отверстие в полу, использовали в качестве туалета. В вагоне всё было пропитано неприятным запахом.
+Пока поезд был в пути, были и умершие. Потом приходили охранники, солдаты и спрашивали, есть ли мёртвые. Если были — оттягиваешь их к двери, а они потом сами забирали. Иногда поезд останавливался, посреди степи или около какого-нибудь села, иногда возле какого-нибудь города. В эти моменты народ быстро-быстро выходил, ходил к водокачке и старался быстро-быстро набрать воду. Иногда не было никакой посуды, не было и кастрюли, ничего не было. Некоторые люди взяли кастрюли, спускались и быстро разводили огонь, чтобы постараться успеть что-то приготовить. В этот момент, это был очень короткий промежуток времени, поезд трогается. Так люди и мучились. Но иногда давали еду. Приносили соленую рыбу, мол, вот вам. Народ потом, дерясь, брал её. Кому достанется одна рыба, детям, кому-то… 
+У меня был старший брат, его звали Билял, ему было 15 лет. Он старался не оставлять нас голодными. Когда поезд останавливался, бежал за водой, набирал воду из водокачки, пытался что-то готовить. Таким образом, он делал всё, чтобы помочь нашей семье. Родители уже были пожилые. Во время депортации в нашей семье, рядом с нами никого из старших не было. Старшая сестра осталась в Симферополе, вместе с артистами. Их тоже не было рядом с нами. В нашей семье была мама Зияде Булгъакъ. Булгъакъ — это древнее родовое название. Отец — Смедля Челебиев. Брату Билялу было 15 лет, мне 11, я был уже довольно большим ребёнком. Мне было 11 лет, я всё помню, помню, как нас депортировали… 
+Нас привезли в город Ярославль. Там в одно село. Название села я не помню. Ярославская область, но не сам город, а село. Нас там разгрузили. Там были какие-то новые построенные дома. Там дома деревянные строили. Один из таких деревянных домов выделили нашему народу. Мы там жили. Я не помню, сколько мы там пробыли. Наверное, больше месяца. Там мы жили. А потом нас переселили в Костромскую область. Привезли в одно село, там были бараки. Нас, где-то 10 семей, разместили там, остальных — там были маленькие сёла, там разместили крымскотатарский народ. Так нас и распределили. Там не было школы для детей, не было газет, там не было ничего из того, что мы называем культурой. Ни газеты, ни книги не было почитать… И как быть? Дети, вырастая в такой среде, становятся невеждами. Мне было 11 лет. Так получилось, что были только дети, старики и женщины, мужчин не было. Это было одна из форм геноцида.Нет воспроизводства человека. 
+После окончания 10-го класса меня поставили на учёт в Фергане как крымского татарина. Я пошёл и взял у коменданта разрешение, чтобы поехать в Ташкент и поступать в институт. Поехал в Ташкент, учился на инженера механизации в сельскохозяйственном институте. Поступил туда. Первый курс окончил хорошо. Так, опять же, такая обстановка была. Ищешь свой народ, было один-два человека, учатся, но их было мало, наш народ очень редко поступал в институты. Если мы — крымские татары видели других крымских татар, они были для нас как родственники, мы общались друг с другом как с роднёй. Таким образом, на все праздники мы объединялись. Потом, начали узнавать друг с друга, студенты начали приобщаться друг к другу, именно студенты. Но организованного движения крымских татар тогда ещё не было. Нашим национальным вопросом начали заниматься наши старики, бывшие работники Крымской АССР, партизаны, военачальники — много таких людей было среди нас. Другие народы вернули на свою Родину, а о нашем народ даже речи нет, не возвращают, продолжаются репрессии. Если взять культурно, какое положение, ничего не было. Нам даже не разрешали произносить слово “крымские татары”. Чтобы наш народ просто так не сажали в тюрьмы, не подвергали репрессиям, в нашем национальном движении мы выработали особые условия движения, и наши должны их придерживаться. Это основные принципы национального движения вырабатывались. Об этом немного сложно говорить по-крымскотатарски. А  это уже важные моменты были, чтобы нас не репрессировали, чтобы мы никаких законов не нарушали, а ставили вопросы о решении нашего вопроса. Это был очень трудный процесс выработки принципов национального движения. 
+Поехав в Крым, я взял домик в селе Тобен-Сарай Карасубазарского района. Один старенький домик купил. Переехал туда. И опять же наш вопрос нас не оставляет, если ты уже присоединился к национальному движению, то оттуда выбраться невозможно. Наш народ депортируют, мучают, арестовывают в Крыму. Выгоняют со словами: “Уезжайте из Крыма”. Ко мне тоже пришли и говорят, мол, уезжай из Крыма или  мы тебя арестуем. Я ответил им: “А куда я уеду? Это наша земля. Куда уеду? Мне некуда уезжать”. Я никуда не уеду. Но из этого Тобен-Сарая меня 5 раз высылали. А я снова возвращался. Я сказал, что не уеду. Каждый раз с изъятием имущества. 5 раз меня высылали из Тобен-Сарая. В последний раз… я возвращался и снова заходил в дом. На тот момент я уже был женат. Жену не трогали, у неё была прописка, а меня выселяли. Таким образом меня много мучали. А что мне было делать. Я снова вернулся. Потом в мой дом заселили русскую семью. После этого я уже не мог попасть в свой дом. Там уже были их вещи, они могли меня обвинить в том, что я вор. И я уже не мог зайти в свой дом, чтобы жить. А что мне делать? Сказал, что я из Крыма не уеду. У меня было такое кредо: из Крыма я никак не уеду, это моя земля, я там буду жить. Хотите — не хотите, всё равно здесь буду жить. Хотите сажать, сажайте. Всё-равно я из Крыму не уеду. Таким образом, я начал жить в Крыму. 12 лет жил на вокзалах.</p></div>
+<hr><h2>Места в записи</h2><ul class="places"><li><a href="../selo/kefe.html">Кефе</a> <span style="color:#6b6459">→ Феодосия</span></li><li><a href="../selo/toben-saray.html">Тобен-Сарай</a> <span style="color:#6b6459">→ Кривцово</span></li></ul>
+
+</div>
+<script>
+(function(){
+var q=new URLSearchParams(location.search).get('q'); if(!q) return;
+function stem(w){w=w.toLowerCase().replace(/\u0451/g,'\u0435');
+ if(/^[\u0430-\u044f-]+$/.test(w)){ if(w.length>5) w=w.replace(/(ами|ями|ого|ему|ому|ыми|ими|ях|ам|ям|ах|ов|ев|ью|ия|ии|ие|ей|ем|ом|ой|ую|юю|ые|ий|ым|им|ых|их)$/,'');
+ if(w.length>4) w=w.replace(/[аеийоуыьэюя]$/,''); }
+ else if(/^[a-z'-]+$/.test(w)){ if(w.length>5) w=w.replace(/(ing|ies|ed|es|s)$/,''); }
+ return w;}
+var ws=q.toLowerCase().split(/[^0-9a-z\u0430-\u044f'-]+/).filter(function(w){return w.length>1});
+if(!ws.length) return;
+var pat=ws.map(function(w){var st=stem(w); if(st.length<3) st=w;
+ return st.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+(/^[\u0430-\u044f-]+$/.test(w)?'[\u0430-\u044f]{0,4}':'[a-z]{0,3}')}).join('|');
+var rx=new RegExp('('+pat+')','gi');
+var first=null;
+['.txt','.cardbox','.lead'].forEach(function(sel){
+ document.querySelectorAll(sel).forEach(function(root){
+  var it=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),ns=[],n;
+  while(n=it.nextNode()) ns.push(n);
+  ns.forEach(function(node){
+   if(!rx.test(node.nodeValue)) return; rx.lastIndex=0;
+   var sp=document.createElement('span');
+   sp.innerHTML=node.nodeValue.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})
+     .replace(rx,'<mark>$1</mark>');
+   node.parentNode.replaceChild(sp,node);
+   if(!first) first=sp.querySelector('mark');
+  });
+ });
+});
+if(first) setTimeout(function(){first.scrollIntoView({block:'center'})},60);
+})();
+</script>
+<footer class="site"><div class="foot-in">
+<p class="foot-txt">Проект ведёт Fundacja Krymski Dom. Описание архива ведётся при поддержке Австрийского культурного форума в Варшаве, Ukraine Office Austria, Министерства европейских и международных дел Австрии и Австрийско-украинской комиссии историков. Проект реализуется в сотрудничестве с Украинским институтом в Киеве и Инициативой крымскотатарских студий.</p>
+<p class="foot-txt" style="margin-top:-18px">Живопись на страницах сайта — Рустем Эминов, серия «Депортация» («Унутма»).</p>
+<div class="logos">
+<span><img src="../../media/krymski-dom-logo.png" alt="Krymski Dom" style="height:46px"></span>
+<span><img src="../../media/forum_austr_logo_trim.png" alt="Austriackie Forum Kultury" style="height:30px"></span>
+<span><img src="../../media/ukraine-office-austria_logo_black.svg" alt="Ukraine Office Austria" style="height:54px"></span>
+<span><img src="../../media/BMEIA_Logo_srgb_EN.svg" alt="BMEIA" style="height:54px"></span>
+<span><img src="../../media/OEUHK_logo_long_vertical.svg" alt="OEUHK" style="height:62px"></span>
+<span><img src="../../media/ukrainian-institute-logo-web.png" alt="Ukrainian Institute" style="height:38px"></span>
+<span><img src="../../media/inicjatywa-studiow-krymskotatarskich-hi.png" alt="Inicjatywa Studiow Krymskotatarskich" style="height:62px"></span>
+</div>
+<p class="foot-nav"><a href="mailto:kontakt@krymskidom.pl">kontakt@krymskidom.pl</a> · <a href="../index.html">Истории депортации</a> · <a href="../svidetelstva.html">Опровержение</a></p>
+</div></footer></body></html>
