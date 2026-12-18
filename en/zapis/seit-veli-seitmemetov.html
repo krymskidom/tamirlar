@@ -1,0 +1,284 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seit-Veli Seitmemetov — Tamırlar</title><style>*{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;color:#0B0D0C;background:#D8E0DF;line-height:1.6;font-size:17px}
+a{color:#A61E2A;text-decoration:none}a:hover{text-decoration:underline}
+img{max-width:100%}
+.top{padding:34px 32px 24px;display:flex;align-items:center;justify-content:center}
+.top img{height:112px;display:block}
+nav.main{background:#111413;position:sticky;top:0;z-index:50}
+nav.main ul{list-style:none;margin:0 auto;padding:0;max-width:1480px;display:flex;flex-wrap:wrap;justify-content:center;gap:0}
+nav.main li{position:relative}
+nav.main a{display:block;color:#D8E0DF;font-size:12px;letter-spacing:.8px;text-transform:uppercase;font-weight:500;padding:17px 11px;white-space:nowrap}
+nav.main a:hover{color:#fff;background:#A61E2A;text-decoration:none}
+nav.main a.on{color:#A61E2A}
+nav.main li.lang{margin-left:6px}
+nav.main li.lang.first{margin-left:28px;border-left:1px solid #2c3230;padding-left:10px}
+nav.main li.lang a{padding:17px 8px;letter-spacing:1.2px;color:#8b9693}
+nav.main li.lang a.on{color:#D8E0DF}
+nav.main a.on:hover{color:#fff}
+nav.main li ul{display:none;position:absolute;left:0;top:100%;background:#111413;min-width:260px;flex-direction:column;padding:6px 0;gap:0}
+nav.main li:hover ul{display:flex}
+nav.main li ul a{padding:11px 20px;letter-spacing:1.1px}
+.hero{position:relative;background:#0B0D0C center 40%/cover no-repeat;color:#fff;padding:120px 32px 110px;text-align:center;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(6,7,7,.34),rgba(6,7,7,.56))}
+.hero>*{position:relative}
+.hero h1{margin:0;font-size:54px;font-weight:900;letter-spacing:-.5px;color:#A61E2A;line-height:1.08;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hero p{margin:14px auto 0;max-width:40em;font-size:19px;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.hero .credit{position:absolute;right:16px;bottom:10px;margin:0;font-size:11px;letter-spacing:.6px;color:rgba(255,255,255,.45);text-shadow:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px 70px}
+.crumbs{font-size:12px;color:#6d7876;margin:26px 0 0;letter-spacing:1.4px;text-transform:uppercase}
+h1.pg{font-size:40px;margin:26px 0 10px;font-weight:900;letter-spacing:-.4px}
+h2{font-size:25px;margin:38px 0 14px;font-weight:900}
+.lead{font-size:19px;color:#3c4442;max-width:46em}
+.filters{background:#fff;padding:18px 22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:26px}
+.filters label{font-size:12px;letter-spacing:2px;color:#6d7876;margin-right:6px}
+.filters select{font:inherit;font-size:15px;padding:9px 12px;border:1px solid #cdd6d5;background:#fff;color:#0B0D0C;width:230px}
+.filters input{font:inherit;font-size:15px;padding:9px 12px;border:1px solid #cdd6d5;background:#fff;color:#0B0D0C}
+.filters input{min-width:260px;flex:1}
+.filters button{font:inherit;font-size:15px;background:none;border:0;color:#A61E2A;cursor:pointer}
+.count{font-size:12px;color:#6d7876;margin:20px 0;letter-spacing:1.6px;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:#fff;display:block;color:inherit;transition:transform .12s}
+.card .thumb{position:relative;aspect-ratio:16/9;background:#0B0D0C center/cover no-repeat}
+.card .thumb:after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:#A61E2A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23fff'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/22px no-repeat}
+.card .nm{position:absolute;left:0;bottom:0;right:0;padding:12px 16px;color:#fff;font-size:15px;letter-spacing:2px;text-transform:uppercase;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.card .b{padding:18px 20px 20px}
+.card h3{margin:0 0 8px;font-size:19px;color:#A61E2A}
+.card p{margin:0 0 6px;font-size:15px;color:#3c4442}
+.card:hover{transform:translateY(-3px)}
+.tag{display:inline-block;font-size:11px;letter-spacing:1px;text-transform:uppercase;padding:4px 10px;margin-top:10px;background:#D8E0DF;color:#3c4442}
+.rec{display:grid;grid-template-columns:1fr 350px;gap:30px;margin-top:14px}
+.player{aspect-ratio:16/9;background:#0B0D0C}
+.player iframe{width:100%;height:100%;border:0;display:block}
+.cardbox{background:#fff;padding:26px}
+.cardbox .ttl{font-size:12px;letter-spacing:2px;color:#A61E2A;margin-bottom:16px;text-transform:uppercase}
+.cardbox dt{font-size:13px;color:#6d7876;margin-top:14px}
+.cardbox dd{margin:2px 0 0;font-size:15px}
+.txt{max-width:44em;font-size:19px;background:#fff;padding:30px 36px}
+.txt p{margin:0 0 1em}
+hr{border:0;border-top:1px solid #b9c5c3;margin:44px 0 0}
+.hint{font-size:14px;color:#6d7876;margin-top:12px}
+.places{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:19px;margin:0;padding:0;list-style:none}
+.old{text-decoration:line-through;text-decoration-color:#A61E2A;text-decoration-thickness:3px}
+.big{font-size:54px;font-weight:900;margin:20px 0 2px;letter-spacing:-.6px}
+.ren{font-size:13px;letter-spacing:2px;color:#A61E2A;margin:8px 0 0;text-transform:uppercase}
+.cblock{margin:30px 0;background:#fff}
+.cblock>h3{background:#A61E2A;color:#fff;margin:0;padding:20px 28px;font-size:21px;line-height:1.35;font-weight:900}
+.cblock .sub2{background:#0B0D0C;margin:0;padding:14px 28px;font-size:15px;color:#D8E0DF}
+.cblock .body{padding:6px 28px 24px}
+.cblock .grp{font-size:12px;letter-spacing:2px;color:#A61E2A;margin:24px 0 0;text-transform:uppercase}
+.cnum{font-size:12px;letter-spacing:2px;color:#6d7876;padding:16px 28px 0;text-transform:uppercase}
+.wit{padding:18px 0;border-bottom:1px solid #e3e9e8}
+.wit:last-child{border-bottom:0}
+.wit p{margin:0;font-size:19px}
+.wit .who{display:block;margin-top:8px;font-size:13px;color:#A61E2A;font-weight:700}
+.toc{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 10px}
+.toc a{padding:11px 16px;font-size:15px;background:#fff;color:#0B0D0C;line-height:1.4;max-width:46em}
+.prose{background:#fff;padding:34px 44px;font-size:19px}
+.prose p{max-width:46em}
+.prose p{margin:0 0 1em}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:24px}
+.tile{background:#fff;padding:26px 28px;display:block;color:inherit}
+.tile b{display:block;font-size:19px;color:#A61E2A;margin-bottom:6px}
+.tile span{font-size:15px;color:#3c4442}
+.tile:hover{text-decoration:none;transform:translateY(-3px)}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:26px}
+.pers{margin:0;background:#fff}
+.pers img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.pers figcaption{padding:20px 22px 24px}
+.pers b{display:block;font-size:21px;font-weight:900;color:#0B0D0C}
+.pers span{display:block;margin-top:5px;font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:#A61E2A}
+@media(max-width:980px){.team{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.team{grid-template-columns:1fr}}
+.hit{background:#fff;padding:20px 24px;margin-bottom:16px}
+.hit>a{font-size:20px;font-weight:900}
+.hit p{margin:10px 0 0;font-size:16px;color:#3c4442;line-height:1.55}
+.hit p.en{color:#6d7876;font-style:italic}
+mark{background:#F6D9DC;color:#0B0D0C;padding:0 2px}
+#q{min-width:340px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+.big1{background:#fff;padding:30px 32px}
+.big1 b{display:block;font-size:46px;font-weight:900;color:#A61E2A;line-height:1.05;letter-spacing:-1px}
+.big1 span{display:block;margin-top:10px;font-size:17px;color:#3c4442}
+h2.sect{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#A61E2A;margin:44px 0 16px;font-weight:900}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.nm1{background:#fff;padding:22px 24px}
+.nm1 b{display:block;font-size:34px;font-weight:900;color:#0B0D0C;line-height:1.1;letter-spacing:-.5px}
+.nm1 span{display:block;margin-top:7px;font-size:15px;color:#3c4442;line-height:1.4}
+.nm1.zero b{color:#A61E2A;font-size:56px}
+@media(max-width:980px){.nums{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}}
+@media(max-width:620px){.nums{grid-template-columns:1fr}}
+.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:22px}
+.rule{background:#fff;padding:22px 24px 26px;position:relative}
+.rule b{display:block;font-size:58px;font-weight:900;line-height:1;color:#c3cecc;letter-spacing:-2px}
+.rule span{display:block;margin-top:10px;font-size:16px;line-height:1.4;color:#0B0D0C}
+.qlist{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.qblock{background:#fff;padding:24px 28px 26px}
+.qblock h3{margin:0 0 12px;font-size:17px;font-weight:900;color:#A61E2A;line-height:1.3}
+.qblock ul{margin:0;padding-left:20px}
+.qblock li{font-size:16px;line-height:1.5;margin-bottom:7px;color:#3c4442}
+@media(max-width:980px){.rules{grid-template-columns:repeat(2,1fr)}.qlist{grid-template-columns:1fr}}
+@media(max-width:620px){.rules{grid-template-columns:1fr}}
+footer.site{background:#0B0D0C;color:#D8E0DF;padding:48px 32px 56px;margin-top:50px}
+.foot-in{max-width:1136px;margin:0 auto}
+.foot-txt{margin:0 0 28px;font-size:15px;color:#9fadab;max-width:56em;line-height:1.55}
+.logos{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.logos span{background:#fff;padding:13px 18px;display:flex;align-items:center;height:86px}
+.logos img{display:block}
+.foot-nav{margin:26px 0 0;font-size:15px}
+@media(max-width:980px){.grid,.tiles{grid-template-columns:repeat(2,1fr)}.rec{grid-template-columns:1fr}}
+@media(max-width:620px){.grid,.tiles{grid-template-columns:1fr}.hero h1{font-size:34px}.top img{height:64px}}
+</style></head><body>
+<div class="top"><a href="../index.html"><img src="../../media/tamirlar-logo-dark.png" alt="Tamırlar"></a></div>
+<nav class="main"><ul>
+<li><a href="../razdel/o-proekte.html">About the project</a></li>
+<li><a href="../razdel/komanda.html">Project team</a></li>
+<li><a href="../index.html">Stories of the deportation</a></li>
+<li><a href="../razdel/o-deportacii.html">The deportation ▾</a>
+ <ul><li><a href="../razdel/o-deportacii.html">The deportation</a></li>
+     <li><a href="../razdel/deportaciya-v-cifrah.html">The deportation in numbers</a></li></ul></li>
+<li><a href="../poisk.html">Search</a></li>
+<li><a href="../svidetelstva.html">Setting it straight</a></li>
+<li><a href="../razdel/prinyat-uchastie.html">Take part</a></li>
+<li><a href="../razdel/kontakty.html">Contacts</a></li>
+<li class="lang first"><a href="../../ru/zapis/seit-veli-seitmemetov.html">RU</a></li><li class="lang"><a class="on" href="../../en/zapis/seit-veli-seitmemetov.html">EN</a></li></ul></nav>
+
+<div class="wrap">
+<p class="crumbs"><a href="../index.html">Tamırlar</a> → Stories of the deportation → Seit-Veli Seitmemetov</p>
+<h1 class="pg">Seit-Veli Seitmemetov</h1>
+<div class="rec">
+ <div><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/_0WZl6cd0yI?rel=0" allowfullscreen></iframe></div>
+ <p class="hint"><a href="https://www.youtube.com/watch?v=_0WZl6cd0yI" target="_blank">open on YouTube</a> · <a href="https://tamirlar.com/ru/сеит-вели-сеитмеметов/" target="_blank">original: tamirlar.com</a></p>
+ <p class="lead" style="margin-top:18px">Seit-Veli Seitmemetov always wanted to sing. He was prophesied to become a singer. He went to the conservatory to Moscow, although he was in exile and violated the curfew. But after his return from the auditions, he was no longer allowed to leave the settlement. Seit-Veli Seitmemetov’s dreams of being on a stage have never come true.
+The video was sent by Ali Seitmemetov.</p></div>
+ <div class="cardbox"><div class="ttl">Record card</div><dl><dt>Year of birth</dt><dd>1932</dd><dt>Place of birth</dt><dd>Saki</dd><dt>Deported from</dt><dd>Aşağı Camin village (now Geroyskoye), Saki district</dd><dt>Family before deportation</dt><dd>8 people; his father and brother were taken away a week before the deportation</dd><dt>Time to pack</dt><dd>5 minutes</dd><dt>Loading station</dt><dd>Saki</dd><dt>Time in transit</dt><dd>18–20 days</dd><dt>Place of exile</dt><dd>Bayaut state farm, the Hungry Steppe (Uzbekistan); later Chirchik</dd><dt>Losses</dt><dd>his father and four sisters died of hunger and dysentery by the summer of 1945</dd><dt>What never happened</dt><dd>passed the audition for the Moscow Conservatory, but the commandant would not let him leave the special settlement</dd><dt>Video submitted by</dt><dd>Ali Seitmemetov</dd><dt>Language of the interview</dt><dd>Russian</dd></dl></div></div>
+<hr><h2>Full text</h2><div class="txt"><p>— I am Seit-Veli Seitmemetov I was born in 1932, the city of Saky. In 1941, in November, after the beginning of the war, the Germans came to the city of Saky. There were eight of us in the family back then: 6 children, father and mother. When the Germans came to town, my father was an old man. He said we wouldn’t survive the war in the city, we should move to the village.  And we went to the village of Ashagy Dzhamin. It was 12 kilometers from Saky. Now it’s a village of Geroyskoye, Saky Raion.  These three years of war we lived in the village. 
+On May 18, 1944 at 3 a.m. two soldiers with guns broke into our house. And a week before that, my father and brother were taken away. At that time, it seems that there was an instruction to remove the male population, so that there would be no possible conflict during the eviction.  There were 5 children and my mother, 6 people. At 3:00 a.m. soldiers with machine guns broke in: «Get up, get out of here.»   They didn’t read anything, they said: «We’re evicting you.»  But they didn’t say where. That’s it. We were given 5 minutes, because our village was Russian, and 4 Crimean Tatar families lived in the village. And in five minutes, they evicted everyone. There were other soldiers in those houses, other soldiers in our house.  And within five minutes, they loaded us on a car and took us to Saky.
+— And they didn’t tell you where, for how long?
+— No. They didn’t say anything. They just said: «You’re like traitors to our homeland, traitors. We’re evicting you from Crimea.
+— How much time did they give you to pack?
+— Five minutes. Well, there were four families there. Brigades of soldiers were distributed to all the families and we were immediately taken to Saky. To the train station. Freight cars were already there. And there were already people who were loaded. Apparently, the nearest villages were brought earlier and loaded into the wagons.
+— And how much were you allowed to take?
+— They said: «As much as you can take, take it.» And as we later realized, in other villages where were a lot of Crimean Tatars, they couldn’t gather all the people in 5 minutes.  It’s been an hour and a half, people were told. And then, the soldiers were different. There were angry soldiers. They were told: «You must evict them. They’re traitors.» And there were soldiers who were good-natured, sympathetic. In other Crimean Tatar villages soldiers explained to people: «Come on, gather what you can take with you, because the road will be long.» Some soldiers explained to people, but they didn’t tell us anything like that.
+— Were you or any members of your family  subjected to any kind of violence?
+— No violence. They just pushed with the buttstock. They shouted: «Get out,» that’s all. We couldn’t even get dressed properly.
+— Where did you say you were gathered together?
+— We were gathered in Saky at the train station.
+— How long did they keep you there?
+— Until the train was full.
+— How were you treated at the station?
+— At the station, they were just pushing us into the wagon, that’s all.  Pushed with buttstocks, and that’s it.
+— On what kind of transport were you taken to the train station?
+— We were taken by car. From the village to Saky. 
+— With an escort?
+— Yes. The soldiers, they were in the car, too.
+— How many people were evicted from your house? How many people were in your family?
+— My dad and brother weren’t hоme, so six people were evicted: Four sisters, my mother and I.
+— Did the whole family get in the same wagon?
+— The whole family’s in the same wagon, yes. And six people were evicted from our house.
+— How many people were in the wagon?
+— There were a lot of people in the wagon. It was too crowded.
+-The wagon was full, the freight car.
+— Crowded?
+— The wagon was completely full. There was nowhere to step.
+— What kind of sanitary conditions were there?
+— A shelf was made there so you could lie on that shelf. The wagon was full, and there were people on the shelf in that freight car.
+— There were no sanitary conditions, right?
+— There were no sanitary conditions. There was some kind of container. It was a toilet. When the train stopped at the station, this container was taken out, poured out and put back again.
+— Did they feed you?</p><p>— Some people took food… I think they were carrying buckets of something. Some people ate something. Some people managed to take food.
+— So, did some people have food?
+— Just those who managed to take something.  I’m telling you, it wasn’t just our family in that wagon. There were three families from our village. There were a few families from the villages. And the people from Crimean Tatars villages, they were allowed to take something. «Take something. It will be a long way. «Take!» that’s what they were told. And they did. And so they had food there. They had some flour and potatoes. And when the train stopped, people got out. They were allowed to go out. They were just making some kind of fire to cook something, scones. And if the train honked, everybody was running to the wagons and everything was left on the street.
+— How often did the train stop?
+— Well, It stopped… It was a long way, and then it stopped at the stations.
+— Well, how often did it stop?
+— When people were dying, it stopped. There were a lot of sick people. There were people who died in the echelon. When the train stopped, the dead were taken out and left behind. 
+— Just on the street?
+— Yes, on the street. It was impossible to bury them.
+— You weren’t allowed, were you?
+— We weren’t allowed to.
+— So they just took the dead bodies out and threw them away?
+— They threw them out on the street, and that’s it, yes.
+— Did anybody from your family die?
+— My family survived. They were all alive. We were driven for a long time. For 18-20 days, perhaps. Through Russia, through the Kazakh steppes we were brought to Uzbekistan. Crimea is an European part. And we were brought to Uzbekistan to Central Asia. It was already hot in the middle of June. Fifty degrees of heat. And can you imagine: a man who came from Europe with such a climate, and got into such a heat. It was impossible to breathe. And the water was in the hauzes. Hauz is a big ditch. And there’s stagnant water. We were drinking this water. And we became ill with dysentery. 
+In winter people became sick. In winter, people had already started dying, because everyone was hungry, cold and sick. People were just dying.
+— When you got here, how were you met? How did people meet you? 
+— Then in Uzbekistan in 1944, the Uzbeks were ignorant. The Uzbeks were ignorant and uneducated. They had been prepared, of course: «Here they come. People. They’re traitors. They’re traitors to their homeland. They will settle with you.» People were told so. They didn’t know anything, they didn’t understand anything. And when they brought us to this village, it was called Bayaut…
+— How did you get from the station to Bayout? On what?
+— First we were brought 150 kilometers from Tashkent, that station was called Merdachun, the train station. 
+— We were brought there, and then we were taken to different villages. .
+— Did your train get there? To Merdachun?
+— It arrived in Merdachun, yes. And from there they started to take people to the villages. And we got to a village called Bayaut state farm. A downtrodden village, a cotton village, a hungry steppe, in short. And so we got there. The barracks were ready. We settled in these barracks. There was nothing but straw. Barack was with the cement floor. And that’s how the six of us… Then my brother found us. And seven people lived in this barrack. Dad wasn’t there.
+— How did the local authorities treat you? And how did the locals treat you?
+— Well, the Uzbeks, of course, are Muslims, too. They were wary of us at first, they didn’t trust us. And then, when they realized that we are the same people as they are, only Europeans, Muslims, a few months later their attitude changed.
+— And before that, how were you treated?
+— And before that, they were wary of us. Because they were told that dangerous people were coming.
+— Well, didn’t they do anything wrong to you?
+— No, they didn’t do anything wrong. We couldn’t do anything. But when summer came and there was nothing to eat, people were looking for something to eat. In the cornfields, we picked corns.
+— Was it when you get there?
+— When we were brought to Uzbekistan to this Bayaut. And the Uzbeks, they were very tough people. Women and girls were killed and raped for an ear of corn. For one ear of corn. That’s how it was at first. Then by summer, by winter, the diseases started.. People were dying from dysentery and malaria. And in winter, in February, my father arrived.  He had been in the city of Tula, in the mine, he had been working in the mine.</p><p>He came and found us in Bayaut. He saw us, how sick we were.. We were starving, it was freezing. And he got sick, too. And by the summer of 1945, 4 people from our family died of hunger and disease. Dysentery. My father died and four of my sisters died. I survived. I was walking with a knapsack and begged. And the others… There’s a brother and a sister left. And we begged. And I was saved from starvation by a Russian family. I could have died, too, but I was saved from starvation by a Russian family. I went begging. And Mom was in a condition that she couldn’t walk, too. Just bones, like a mummy.
+I brought bread and we survived. Four people in the family died. My sister Selime and brother, my mum and I survived. Four people left: mother, brother, Selime and I. And four sisters and my father died. There were eight of us in the family: four died, four survived. 
+— We had to bury them. But how? 
+— As I said, the whole families were dying. 4 people died in our family. And to bury… People didn’t have the strength. And in 1945 the soldiers returned from the front, in 1945 the war ended, the soldiers returned from the front. Officers, Crimean Tatar soldiers. And the commandant was ripping their shoulder straps off. And they’re all in uniform, with orders, with medals. He ripped off their shoulder straps and made them look like special migrants in the commandant’s office.
+— Even though they fought at the front?
+— Even though they fought at the front. And these people were even more or less healthy in 1945 in the summer. But they got exhausted in a few months. They were digging. 2-3-4 bayonets were dug up and the dead were buried there. In morning we came there. We heard the howling, the jackals screaming. We heard jackals screaming in the villages. And in the morning, the dead were pulled out by jackals, torn apart. That’s how it was.
+— When did you return to Crimea and where?
+— Then I moved to Chirchik. In 1957, I was strong enough to move to Chirchik. Tashkent region, Chirchik city. I had a Russian comrade there. He told me how the Crimean Tatars were brought to Chirchik station. And people were told that the traitors were coming. He told me, this guy. He was my age. He was 13 years old at the time of deportation. He told me that when they were brought in, he came to the station, and people were ready with fittings, with pipes. All those people who were waiting at the station. They said: «They’re bringing traitors. People like that, dangerous people. And when the train stopped, they heard the crying and the moans. When they opened the wagon, people began to fall out. And he… This guy told me: «I was ashamed. I started to hide this rebar. We began to hide fittings, pipes. And went from there. We realized that women and children were brought here». That’s what happened in Chirchik. He told me, this guy. Well, I came to Chirchik in 1957, got a job at the factory. And in 1958, I was already such a strong guy. I was in my 20s. In 1958, I was 26 years old. I met a girl, her name was Sayde. And so we got married in 1958.
+— When did you get back to Crimea? Where?
+— I returned to Crimea… my family remained in Chirchik. I returned to Crimea in 1969, because in 1956 there was the 20th Congress. Khrushchev rehabilitated some of the nation, that were also deported. Chechens, Ingushes, Karachays, Kalmyks. They were returned to their homeland, but the Crimean Tatars and Volga Germans were allowed to live only within Russia.
+— Within the Union?
+— Yes, the Union. They had no right to return to Crimea. This was the decree in 1968. 
+Well, I came here on my own in 1969. I came here and lived for a whole year without a residence permit.
+— Where exactly did you come back to?
+— I went back to Saky raion. Since I was evicted from Saky, Saksky raion, I went back to Saksky raion. When I was a kid, I was 12 years old, my mother and I used to walk to Saky sometimes. My mother sang very well. She used to tell me: «Son, sing a song.» And I started singing. On the road my mom and I were singing. I started singing Crimean Tatar songs. I had such a clear voice. And when we were brought to Uzbekistan. In 1953, I graduated from 8th grade school. I had a voice, and I wanted to sing, and I went to Samarkand, went to the music school for the vocal department. I studied there very well for a year. I studied there very well. I got… At the time, there was a Stalin prize, and the students were given Stalin prize. I was a straight-A student, and that’s why I was given Stalin prize. I lived in a dorm, studied at a music school in the vocal Department. I studied for a year. I was prophesied to have a great future as a singer. I decided to go to Moscow, to enter the Conservatory. And you had to take the train to Moscow. No ticket, I’m in the vestibules. And it was impossible to go. It was impossible to go, there was a curfew, it was impossible to go to Moscow. That’s how I got to Moscow, travelling in the vestibules. I came to Moscow. And if you remember, there was a movie about a girl, a movie called «Prihodite zavtra» («Come back tomorrow.») There was such a girl, Frosya, she came from Siberia to go to Moscow too. But it was much later. I went to Moscow in 1953-1954, after finishing my first year. I also tried to get the Professor to listen to me. I was sitting there in the lobby, when the professor was coming, I ran after him: «Could you listen to me, please. Just listen.» And so, as in this movie, only it was much earlier than this girl entered the conservatory.</p><p>Well, he listened to me. Just the same. He called the accompanist into the auditorium. I came on stage. He asked: «What will you sing?» I said: «This is what I’m going to sing.» I sang. He told me: «Okay. We’ll take you.» I told him then: «Please, let me go to Uzbekistan to register. I’m a Crimean Tatar, I’m in a special relocation. He said: «Then go and get your papers, your permission, and then you’ll come to us. » And that’s how I got back to Uzbekistan. When I returned to Uzbekistan, this commandant, his name was Maslov he called my mother, beat her up in the commandant’s office: «Why did your son go to Moscow without permission?» So when I got back, I was told: «Your mother was beaten by the commandant and he is waiting for you too.» I came to his office. He was sitting at the desk like this, and there was an inkwell on his desk. And then there were inkwells … to dip in ink… and they were made of glass. I went to him,took this inkwell and throw it straight to his forehead. I was a big guy then. To the forehead. And he grabbed it like this: «That’s it. You’re…» And it was a rule. The Crimean Tatars were not allowed to move from one village to another. The curfew was such a strict regime. And I went to Moscow.That’s what he said: «25 years of imprisonment. You broke the law. And besides, you hit me. It is 25 years». Well, he put me in jail. People in the village in Bayaut heard that the commandant put me in jail. All the old men gathered, women, men, and begged him: «Forgive him. He’s a young guy. Forgive him.» Well, he took pity on me and said so: «I forgive you, but you’re not going anywhere from the state farm, from Bayout. 
+You’ll work on the field. It’s the only way I’ll forgive you, otherwise 25 years.» 
+And so it happened. I stayed in Bayout, in the village. I started going to work in the field, picking cotton. That’s how I started smoking. And that’s how my musical, vocal career was over.</p></div>
+<hr><h2>Places in this account</h2><ul class="places"><li><a href="../selo/ashagy-dzhamin.html">Ашагъы Джамин</a> <span style="color:#6b6459">→ Геройское</span></li></ul>
+<hr><h2>This account refutes</h2><p><a href="../svidetelstva.html#c1">The Crimean Tatars were deported for collaborating with the Germans</a> · <a href="../svidetelstva.html#c2">People were given time to pack</a> · <a href="../svidetelstva.html#c3">The deportees were given decent conditions</a> · <a href="../svidetelstva.html#c4">It was a resettlement — people were free to return</a> · <a href="../svidetelstva.html#c5">In exile they were taken in, the locals helped — nothing terrible happened</a></p>
+</div>
+<script>
+(function(){
+var q=new URLSearchParams(location.search).get('q'); if(!q) return;
+function stem(w){w=w.toLowerCase().replace(/\u0451/g,'\u0435');
+ if(/^[\u0430-\u044f-]+$/.test(w)){ if(w.length>5) w=w.replace(/(ами|ями|ого|ему|ому|ыми|ими|ях|ам|ям|ах|ов|ев|ью|ия|ии|ие|ей|ем|ом|ой|ую|юю|ые|ий|ым|им|ых|их)$/,'');
+ if(w.length>4) w=w.replace(/[аеийоуыьэюя]$/,''); }
+ else if(/^[a-z'-]+$/.test(w)){ if(w.length>5) w=w.replace(/(ing|ies|ed|es|s)$/,''); }
+ return w;}
+var ws=q.toLowerCase().split(/[^0-9a-z\u0430-\u044f'-]+/).filter(function(w){return w.length>1});
+if(!ws.length) return;
+var pat=ws.map(function(w){var st=stem(w); if(st.length<3) st=w;
+ return st.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+(/^[\u0430-\u044f-]+$/.test(w)?'[\u0430-\u044f]{0,4}':'[a-z]{0,3}')}).join('|');
+var rx=new RegExp('('+pat+')','gi');
+var first=null;
+['.txt','.cardbox','.lead'].forEach(function(sel){
+ document.querySelectorAll(sel).forEach(function(root){
+  var it=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),ns=[],n;
+  while(n=it.nextNode()) ns.push(n);
+  ns.forEach(function(node){
+   if(!rx.test(node.nodeValue)) return; rx.lastIndex=0;
+   var sp=document.createElement('span');
+   sp.innerHTML=node.nodeValue.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})
+     .replace(rx,'<mark>$1</mark>');
+   node.parentNode.replaceChild(sp,node);
+   if(!first) first=sp.querySelector('mark');
+  });
+ });
+});
+if(first) setTimeout(function(){first.scrollIntoView({block:'center'})},60);
+})();
+</script>
+<footer class="site"><div class="foot-in">
+<p class="foot-txt">The project is run by Fundacja Krymski Dom. The archive is being catalogued with the support of the Austrian Cultural Forum in Warsaw, Ukraine Office Austria, the Austrian Federal Ministry for European and International Affairs and the Austrian–Ukrainian Historians Commission, in cooperation with the Ukrainian Institute in Kyiv and the Crimean Tatar Studies Initiative.</p>
+<p class="foot-txt" style="margin-top:-18px">The paintings on this site are by Rustem Eminov, from the Deportation series (Unutma).</p>
+<div class="logos">
+<span><img src="../../media/krymski-dom-logo.png" alt="Krymski Dom" style="height:46px"></span>
+<span><img src="../../media/forum_austr_logo_trim.png" alt="Austriackie Forum Kultury" style="height:30px"></span>
+<span><img src="../../media/ukraine-office-austria_logo_black.svg" alt="Ukraine Office Austria" style="height:54px"></span>
+<span><img src="../../media/BMEIA_Logo_srgb_EN.svg" alt="BMEIA" style="height:54px"></span>
+<span><img src="../../media/OEUHK_logo_long_vertical.svg" alt="OEUHK" style="height:62px"></span>
+<span><img src="../../media/ukrainian-institute-logo-web.png" alt="Ukrainian Institute" style="height:38px"></span>
+<span><img src="../../media/inicjatywa-studiow-krymskotatarskich-hi.png" alt="Inicjatywa Studiow Krymskotatarskich" style="height:62px"></span>
+</div>
+<p class="foot-nav"><a href="mailto:kontakt@krymskidom.pl">kontakt@krymskidom.pl</a> · <a href="../index.html">Stories of the deportation</a> · <a href="../svidetelstva.html">Setting it straight</a></p>
+</div></footer></body></html>
