@@ -1,0 +1,160 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Страница не найдена — Tamırlar</title><style>*{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;color:#0B0D0C;background:#D8E0DF;line-height:1.6;font-size:17px}
+a{color:#A61E2A;text-decoration:none}a:hover{text-decoration:underline}
+img{max-width:100%}
+.top{padding:34px 32px 24px;display:flex;align-items:center;justify-content:center}
+.top img{height:112px;display:block}
+nav.main{background:#111413;position:sticky;top:0;z-index:50}
+nav.main ul{list-style:none;margin:0 auto;padding:0;max-width:1480px;display:flex;flex-wrap:wrap;justify-content:center;gap:0}
+nav.main li{position:relative}
+nav.main a{display:block;color:#D8E0DF;font-size:12px;letter-spacing:.8px;text-transform:uppercase;font-weight:500;padding:17px 11px;white-space:nowrap}
+nav.main a:hover{color:#fff;background:#A61E2A;text-decoration:none}
+nav.main a.on{color:#A61E2A}
+nav.main li.lang{margin-left:6px}
+nav.main li.lang.first{margin-left:28px;border-left:1px solid #2c3230;padding-left:10px}
+nav.main li.lang a{padding:17px 8px;letter-spacing:1.2px;color:#8b9693}
+nav.main li.lang a.on{color:#D8E0DF}
+nav.main a.on:hover{color:#fff}
+nav.main li ul{display:none;position:absolute;left:0;top:100%;background:#111413;min-width:260px;flex-direction:column;padding:6px 0;gap:0}
+nav.main li:hover ul{display:flex}
+nav.main li ul a{padding:11px 20px;letter-spacing:1.1px}
+.hero{position:relative;background:#0B0D0C center 40%/cover no-repeat;color:#fff;padding:120px 32px 110px;text-align:center;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(6,7,7,.34),rgba(6,7,7,.56))}
+.hero>*{position:relative}
+.hero h1{margin:0;font-size:54px;font-weight:900;letter-spacing:-.5px;color:#A61E2A;line-height:1.08;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hero p{margin:14px auto 0;max-width:40em;font-size:19px;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.hero .credit{position:absolute;right:16px;bottom:10px;margin:0;font-size:11px;letter-spacing:.6px;color:rgba(255,255,255,.45);text-shadow:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px 70px}
+.crumbs{font-size:12px;color:#6d7876;margin:26px 0 0;letter-spacing:1.4px;text-transform:uppercase}
+h1.pg{font-size:40px;margin:26px 0 10px;font-weight:900;letter-spacing:-.4px}
+h2{font-size:25px;margin:38px 0 14px;font-weight:900}
+.lead{font-size:19px;color:#3c4442;max-width:46em}
+.filters{background:#fff;padding:18px 22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:26px}
+.filters label{font-size:12px;letter-spacing:2px;color:#6d7876;margin-right:6px}
+.filters select{font:inherit;font-size:15px;padding:9px 12px;border:1px solid #cdd6d5;background:#fff;color:#0B0D0C;width:230px}
+.filters input{font:inherit;font-size:15px;padding:9px 12px;border:1px solid #cdd6d5;background:#fff;color:#0B0D0C}
+.filters input{min-width:260px;flex:1}
+.filters button{font:inherit;font-size:15px;background:none;border:0;color:#A61E2A;cursor:pointer}
+.count{font-size:12px;color:#6d7876;margin:20px 0;letter-spacing:1.6px;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:#fff;display:block;color:inherit;transition:transform .12s}
+.card .thumb{position:relative;aspect-ratio:16/9;background:#0B0D0C center/cover no-repeat}
+.card .thumb:after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:#A61E2A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23fff'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/22px no-repeat}
+.card .nm{position:absolute;left:0;bottom:0;right:0;padding:12px 16px;color:#fff;font-size:15px;letter-spacing:2px;text-transform:uppercase;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.card .b{padding:18px 20px 20px}
+.card h3{margin:0 0 8px;font-size:19px;color:#A61E2A}
+.card p{margin:0 0 6px;font-size:15px;color:#3c4442}
+.card:hover{transform:translateY(-3px)}
+.tag{display:inline-block;font-size:11px;letter-spacing:1px;text-transform:uppercase;padding:4px 10px;margin-top:10px;background:#D8E0DF;color:#3c4442}
+.rec{display:grid;grid-template-columns:1fr 350px;gap:30px;margin-top:14px}
+.player{aspect-ratio:16/9;background:#0B0D0C}
+.player iframe{width:100%;height:100%;border:0;display:block}
+.cardbox{background:#fff;padding:26px}
+.cardbox .ttl{font-size:12px;letter-spacing:2px;color:#A61E2A;margin-bottom:16px;text-transform:uppercase}
+.cardbox dt{font-size:13px;color:#6d7876;margin-top:14px}
+.cardbox dd{margin:2px 0 0;font-size:15px}
+.txt{max-width:44em;font-size:19px;background:#fff;padding:30px 36px}
+.txt p{margin:0 0 1em}
+hr{border:0;border-top:1px solid #b9c5c3;margin:44px 0 0}
+.hint{font-size:14px;color:#6d7876;margin-top:12px}
+.places{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:19px;margin:0;padding:0;list-style:none}
+.old{text-decoration:line-through;text-decoration-color:#A61E2A;text-decoration-thickness:3px}
+.big{font-size:54px;font-weight:900;margin:20px 0 2px;letter-spacing:-.6px}
+.ren{font-size:13px;letter-spacing:2px;color:#A61E2A;margin:8px 0 0;text-transform:uppercase}
+.cblock{margin:30px 0;background:#fff}
+.cblock>h3{background:#A61E2A;color:#fff;margin:0;padding:20px 28px;font-size:21px;line-height:1.35;font-weight:900}
+.cblock .sub2{background:#0B0D0C;margin:0;padding:14px 28px;font-size:15px;color:#D8E0DF}
+.cblock .body{padding:6px 28px 24px}
+.cblock .grp{font-size:12px;letter-spacing:2px;color:#A61E2A;margin:24px 0 0;text-transform:uppercase}
+.cnum{font-size:12px;letter-spacing:2px;color:#6d7876;padding:16px 28px 0;text-transform:uppercase}
+.wit{padding:18px 0;border-bottom:1px solid #e3e9e8}
+.wit:last-child{border-bottom:0}
+.wit p{margin:0;font-size:19px}
+.wit .who{display:block;margin-top:8px;font-size:13px;color:#A61E2A;font-weight:700}
+.toc{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 10px}
+.toc a{padding:11px 16px;font-size:15px;background:#fff;color:#0B0D0C;line-height:1.4;max-width:46em}
+.prose{background:#fff;padding:34px 44px;font-size:19px}
+.prose p{max-width:46em}
+.prose p{margin:0 0 1em}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:24px}
+.tile{background:#fff;padding:26px 28px;display:block;color:inherit}
+.tile b{display:block;font-size:19px;color:#A61E2A;margin-bottom:6px}
+.tile span{font-size:15px;color:#3c4442}
+.tile:hover{text-decoration:none;transform:translateY(-3px)}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:26px}
+.pers{margin:0;background:#fff}
+.pers img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.pers figcaption{padding:20px 22px 24px}
+.pers b{display:block;font-size:21px;font-weight:900;color:#0B0D0C}
+.pers span{display:block;margin-top:5px;font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:#A61E2A}
+@media(max-width:980px){.team{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.team{grid-template-columns:1fr}}
+.hit{background:#fff;padding:20px 24px;margin-bottom:16px}
+.hit>a{font-size:20px;font-weight:900}
+.hit p{margin:10px 0 0;font-size:16px;color:#3c4442;line-height:1.55}
+.hit p.en{color:#6d7876;font-style:italic}
+mark{background:#F6D9DC;color:#0B0D0C;padding:0 2px}
+#q{min-width:340px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+.big1{background:#fff;padding:30px 32px}
+.big1 b{display:block;font-size:46px;font-weight:900;color:#A61E2A;line-height:1.05;letter-spacing:-1px}
+.big1 span{display:block;margin-top:10px;font-size:17px;color:#3c4442}
+h2.sect{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#A61E2A;margin:44px 0 16px;font-weight:900}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.nm1{background:#fff;padding:22px 24px}
+.nm1 b{display:block;font-size:34px;font-weight:900;color:#0B0D0C;line-height:1.1;letter-spacing:-.5px}
+.nm1 span{display:block;margin-top:7px;font-size:15px;color:#3c4442;line-height:1.4}
+.nm1.zero b{color:#A61E2A;font-size:56px}
+@media(max-width:980px){.nums{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}}
+@media(max-width:620px){.nums{grid-template-columns:1fr}}
+.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:22px}
+.rule{background:#fff;padding:22px 24px 26px;position:relative}
+.rule b{display:block;font-size:58px;font-weight:900;line-height:1;color:#c3cecc;letter-spacing:-2px}
+.rule span{display:block;margin-top:10px;font-size:16px;line-height:1.4;color:#0B0D0C}
+.qlist{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.qblock{background:#fff;padding:24px 28px 26px}
+.qblock h3{margin:0 0 12px;font-size:17px;font-weight:900;color:#A61E2A;line-height:1.3}
+.qblock ul{margin:0;padding-left:20px}
+.qblock li{font-size:16px;line-height:1.5;margin-bottom:7px;color:#3c4442}
+@media(max-width:980px){.rules{grid-template-columns:repeat(2,1fr)}.qlist{grid-template-columns:1fr}}
+@media(max-width:620px){.rules{grid-template-columns:1fr}}
+footer.site{background:#0B0D0C;color:#D8E0DF;padding:48px 32px 56px;margin-top:50px}
+.foot-in{max-width:1136px;margin:0 auto}
+.foot-txt{margin:0 0 28px;font-size:15px;color:#9fadab;max-width:56em;line-height:1.55}
+.logos{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.logos span{background:#fff;padding:13px 18px;display:flex;align-items:center;height:86px}
+.logos img{display:block}
+.foot-nav{margin:26px 0 0;font-size:15px}
+@media(max-width:980px){.grid,.tiles{grid-template-columns:repeat(2,1fr)}.rec{grid-template-columns:1fr}}
+@media(max-width:620px){.grid,.tiles{grid-template-columns:1fr}.hero h1{font-size:34px}.top img{height:64px}}
+
+.wrap404{max-width:760px;margin:0 auto;padding:90px 24px 120px;text-align:center}
+.wrap404 h1{font-size:34px;font-weight:300;margin:0 0 18px}
+.wrap404 p{font-size:18px;line-height:1.6;color:#3a4240;margin:0 0 14px}
+.wrap404 .en{color:#6b7472;font-size:16px}
+.wrap404 a.btn{display:inline-block;margin:26px 10px 0;background:#A61E2A;color:#fff;
+padding:13px 26px;font-size:15px;letter-spacing:.5px;text-transform:uppercase}
+.wrap404 a.btn:hover{background:#0B0D0C;text-decoration:none}</style></head><body>
+<div class="wrap404">
+<h1>Такой страницы здесь нет</h1>
+<p>Архив переехал: адреса записей изменились. Откройте каталог и найдите запись по имени,
+селу или слову в тексте.</p>
+<p class="en">The archive has moved and the addresses of the records have changed.
+Open the catalogue and find the record by name, village or a word in the text.</p>
+<a class="btn" href="ru/index.html">Все записи</a>
+<a class="btn" href="en/index.html">All records</a>
+</div>
+<script>
+var MAP = {"/ru/хайрие-аблаева": "/ru/zapis/hayrie-ablaeva.html", "/ru/мурвет-ганиева": "/ru/zapis/murvet-ganieva.html", "/ru/сеит-вели-сеитмеметов": "/ru/zapis/seit-veli-seitmemetov.html", "/ru/шукрие-сулейманова": "/ru/zapis/shukrie-suleymanova.html", "/ru/гульшан-меметова": "/ru/zapis/gulshan-memetova.html", "/ru/алиме-абдуллаева": "/ru/zapis/alime-abdullaeva.html", "/ru/айше-бекирова-я-родилась-когда-расцв": "/ru/index.html", "/ru/джеваир-салиева": "/ru/zapis/dzhevair-salieva.html", "/ru/фахри-караев": "/ru/zapis/fahri-karaev.html", "/ru/надие-сейдамет-когда-я-хотела-выпить": "/ru/index.html", "/ru/зульфие-якубова": "/ru/zapis/zulfie-yakubova.html", "/ru/инает-аблятифова": "/ru/zapis/inaet-ablyatifova.html", "/ru/эдем-абдураимов": "/ru/zapis/edem-abduraimov.html", "/ru/усние-сейтмеметова": "/ru/zapis/usnie-seytmemetova.html", "/ru/рухие-асанова": "/ru/zapis/ruhie-asanova.html", "/ru/мусредин-халилов": "/ru/zapis/musredin-halilov.html", "/ru/шефие-эннанова": "/ru/zapis/shefie-ennanova.html", "/ru/клара-азизованас-вывезли-последним": "/ru/index.html", "/ru/украденное-детство-наджие-фазыловой": "/ru/index.html", "/ru/ремзи-аметов": "/ru/index.html", "/ru/ленуре-белялова-среди-выселявших-на": "/ru/index.html", "/ru/адиле-рустемова-путь-в-ссылку-длился-1": "/ru/index.html", "/ru/мурвет-ганиева-в-нашем-доме-живет-ми": "/ru/zapis/murvet-ganieva.html", "/ru/шефика-демирджи": "/ru/zapis/shefika-demirdzhi.html", "/ru/фадьме-гафарова-2": "/ru/zapis/fadme-gafarova.html", "/ru/садык-алимов": "/ru/zapis/sadyk-alimov.html", "/ru/шефика-зейтуллаева": "/ru/zapis/shefika-zeytullaeva.html", "/ru/эмине-ганиева": "/ru/zapis/emine-ganieva.html", "/ru/сервер-амзаев": "/ru/zapis/server-amzaev.html", "/ru/мерьем-мамбетова": "/ru/zapis/meryem-mambetova.html", "/ru/шевкъие-азизова-нам-говорили-чтобы-в": "/ru/index.html", "/ru/лира-куртиева": "/ru/index.html", "/ru/усние-абдураимова": "/ru/zapis/usnie-abduraimova.html", "/ru/айдер-алимов-узбекам-говорили-что-у-н": "/ru/index.html", "/ru/джелял-челебиев": "/ru/zapis/dzhelyal-chelebiev.html", "/ru/софия-ялпачик-это-было-очень-страшно": "/ru/index.html", "/ru/ремзие-османова": "/ru/zapis/remzie-osmanova.html", "/ru/ваит-мухтаров": "/ru/zapis/vait-muhtarov.html", "/ru/аджере-усеинова": "/ru/zapis/adzhere-useinova.html", "/ru/зеки-бей-в-селе-коккоз-крымские-татар": "/ru/index.html", "/ru/зеврие-осман-2": "/ru/zapis/zevrie-muslyadin.html", "/ru/ремзие-катаева": "/ru/zapis/remzie-kataeva.html", "/ru/таир-уста-я-поклялся-вернуться-в-крым": "/ru/index.html", "/ru/зейтулла-чийгоз": "/ru/zapis/zeytulla-chiygoz.html", "/ru/эльвира-асанова": "/ru/zapis/elvira-asanova.html", "/ru/перит-мурзаметов": "/ru/zapis/perit-murzametov.html", "/ru/зера-магометова-2": "/ru/zapis/zera-magometova.html", "/ru/тамила-байбуганова": "/ru/zapis/tamila-baybuganova.html", "/ru/шикурие-аблаева-я-до-сих-пор-не-понима": "/ru/index.html", "/ru/абхаир-абкелямов": "/ru/zapis/abhair-abkelyamov.html", "/ru/надир-азиев-мы-угощали-солдат-которы": "/ru/index.html", "/ru/лютфи-бекиров": "/ru/zapis/lyutfi-bekirov.html", "/сеіт-велі-сеітмеметов": "/ru/zapis/seit-veli-seitmemetov.html", "/зульфіє-якубова": "/ru/zapis/zulfie-yakubova.html", "/зєвріє-осман": "/ru/zapis/zevrie-muslyadin.html", "/зекі-бей-у-селі-коккоз-кримські-татар": "/ru/index.html", "/інаєт-аблятіфова": "/ru/zapis/inaet-ablyatifova.html", "/джелял-челебієв": "/ru/zapis/dzhelyal-chelebiev.html", "/клара-азізова-нас-вивезли-останніми": "/ru/index.html", "/хайріє-абаєва": "/ru/zapis/hayrie-ablaeva.html", "/шукріє-сулейманова": "/ru/zapis/shukrie-suleymanova.html", "/едем-абдураїмов": "/ru/zapis/edem-abduraimov.html", "/фадьме-гафарова": "/ru/zapis/fadme-gafarova.html", "/аліме-абдулаєва": "/ru/zapis/alime-abdullaeva.html", "/зера-магометова": "/ru/zapis/zera-magometova.html", "/надіє-сейдамет-коли-я-хотіла-випити-в": "/ru/index.html", "/шефіка-зейтулаєва": "/ru/zapis/shefika-zeytullaeva.html", "/джеваір-салієва": "/ru/zapis/ruhie-asanova.html", "/ваіт-мухтаров": "/ru/zapis/vait-muhtarov.html", "/аділе-рустемова-шлях-на-заслання-три": "/ru/index.html", "/шефіє-енанова": "/ru/zapis/shefie-ennanova.html", "/усніє-сейтмеметова": "/ru/zapis/usnie-seytmemetova.html", "/гульшан-мємєтова-2": "/ru/zapis/gulshan-memetova.html", "/ельвіра-асанова": "/ru/zapis/elvira-asanova.html", "/ремзіє-катаєва": "/ru/zapis/remzie-kataeva.html", "/лютфі-бекіров": "/ru/zapis/lyutfi-bekirov.html", "/мусредин-халілов": "/ru/zapis/musredin-halilov.html", "/шикуріє-аблаєва-я-досі-не-розумію-як": "/ru/index.html", "/таїр-уста-я-поклявся-собі-повернутис": "/ru/index.html", "/зейтула-чийгоз": "/ru/zapis/zeytulla-chiygoz.html", "/надір-азієв-ми-пригощали-солдатів-я": "/ru/index.html", "/фахрі-караєв": "/ru/zapis/fahri-karaev.html", "/періт-мурзаметов": "/ru/zapis/perit-murzametov.html", "/ліра-куртієва": "/ru/index.html", "/емінє-ганієва": "/ru/zapis/emine-ganieva.html", "/шефіка-демірджи": "/ru/zapis/shefika-demirdzhi.html", "/софія-ялпачик-це-було-дуже-страшно": "/ru/index.html", "/ремзіє-османова": "/ru/zapis/remzie-osmanova.html", "/усніє-абдураімова": "/ru/zapis/usnie-abduraimova.html", "/аджере-усеїнова": "/ru/zapis/adzhere-useinova.html", "/ленурє-белялова-серед-солдатів-що-на": "/ru/index.html", "/рухiе-асанова": "/ru/zapis/ruhie-asanova.html", "/remzi-ametov": "/ru/index.html", "/сервер-амзаєв": "/ru/zapis/server-amzaev.html", "/таміла-байбуганова": "/ru/zapis/tamila-baybuganova.html", "/мерєм-мамбетова": "/ru/zapis/meryem-mambetova.html", "/мурвет-ганієва-в-нашому-будинку-жив": "/ru/zapis/murvet-ganieva.html", "/айше-бекірова-я-народилася-коли-розц": "/ru/index.html", "/вкрадене-дитинство-наджіє-фазилової": "/ru/index.html", "/айдер-алімов-узбекам-казали-що-у-нас": "/ru/index.html", "/шевкіє-азізова-нам-говорили-щоб-вихо": "/ru/index.html", "/садик-алімов": "/ru/zapis/sadyk-alimov.html", "/en/gulshan-memetova": "/en/zapis/gulshan-memetova.html", "/en/shevkiye-azizova-we-were-told-to-marry-soldiers-so-that-we-would-not-be-evicted": "/en/index.html", "/en/sofia-yalpachik-it-was-very-scary": "/en/index.html", "/en/tair-usta-i-swore-to-return-to-crimea": "/en/index.html", "/en/remzi-ametov-3": "/en/index.html", "/en/remzie-kataeva": "/en/zapis/remzie-kataeva.html", "/en/server-amzaev": "/en/zapis/server-amzaev.html", "/en/abkhair-abkelyamov": "/en/zapis/abhair-abkelyamov.html", "/en/2454-2": "/en/zapis/seit-veli-seitmemetov.html", "/en/elvira-asanova": "/en/zapis/elvira-asanova.html", "/en/edem-abduraimov": "/en/zapis/edem-abduraimov.html", "/en/inaet-ablyatifova": "/en/zapis/inaet-ablyatifova.html", "/en/nadyr-aziyev-we-treated-soldiers-who-later-evicted-us": "/en/index.html", "/en/nadiye-seydamet-when-i-wanted-to-drink-water-they-pointed-a-machine-gun-at-me": "/en/index.html", "/en/lenure-belialova-we-were-helped-by-an-uzbek-who-was-one-of-the-soldiers-who-deported-us": "/en/index.html", "/en/lutfi-bekirov": "/en/zapis/lyutfi-bekirov.html", "/en/zera-magometova-2": "/en/zapis/zera-magometova.html", "/en/adzhere-useinova": "/en/zapis/adzhere-useinova.html", "/en/tamila-baybuganova": "/en/zapis/tamila-baybuganova.html", "/en/emine-ganieva": "/en/zapis/emine-ganieva.html", "/en/shefika-zeitullaeva": "/en/zapis/shefika-zeytullaeva.html", "/en/zulfiye-yakubova": "/en/zapis/zulfie-yakubova.html", "/en/shefika-demirdzhi": "/en/zapis/shefika-demirdzhi.html", "/en/fahri-karaev": "/en/zapis/fahri-karaev.html", "/en/zevriye-osman-2": "/en/zapis/zevrie-muslyadin.html", "/en/meryem-mambetova": "/en/zapis/meryem-mambetova.html", "/en/khayrie-ablaeva": "/en/zapis/hayrie-ablaeva.html", "/en/perit-murzametov-2": "/en/zapis/perit-murzametov.html", "/en/shefie-ennanova": "/en/zapis/shefie-ennanova.html", "/en/lira-kurtieva": "/en/index.html", "/en/usniye-seytmemetova": "/en/zapis/usnie-seytmemetova.html", "/en/ayshe-bekirova-i-was-born-when-trees-were-blooming": "/en/index.html", "/en/murvet-ganiyeva-bizim-evimizde-militsiya-hadimi-yasay-2": "/en/zapis/murvet-ganieva.html", "/en/zeki-bey-crimean-tatars-were-growing-tobacco-in-the-village-of-kokkoz": "/en/index.html", "/en/ruhiye-asanova": "/en/zapis/ruhie-asanova.html", "/en/fadme-gafarova": "/en/zapis/fadme-gafarova.html", "/en/adile-rustemova-the-road-to-exile-took-18-days": "/en/index.html", "/en/jelyal-chelebiev": "/en/zapis/dzhelyal-chelebiev.html", "/en/clara-azyzova-we-were-the-last-ones-to-be-taken-out": "/en/index.html", "/en/shukrie-suleymanova": "/en/zapis/shukrie-suleymanova.html", "/en/murvet-ganieva": "/en/zapis/murvet-ganieva.html", "/en/vait-mukhtarov": "/en/zapis/vait-muhtarov.html", "/en/najiye-fazylovas-stolen-childhood": "/en/index.html", "/en/aider-alimov-uzbeks-were-told-that-we-have-horns": "/en/index.html", "/en/dzhevair-salieva": "/en/zapis/dzhevair-salieva.html", "/en/sadyk-alimov": "/en/zapis/sadyk-alimov.html", "/en/musredin-khalilov": "/en/zapis/musredin-halilov.html", "/en/usnie-abduraimova": "/en/zapis/usnie-abduraimova.html", "/en/shikurie-ablaeva-i-still-dont-understand-how-we-survived": "/en/index.html", "/en/zeytulla-chiygoz": "/en/zapis/zeytulla-chiygoz.html", "/en/remzie-osmanova": "/en/zapis/remzie-osmanova.html", "/en/alime-abdullayeva": "/en/zapis/alime-abdullaeva.html", "/qt/adile-rustemova-18-kun-yolda-edik": "/ru/index.html", "/qt/lutfi-bekirov-2": "/ru/zapis/lyutfi-bekirov.html", "/qt/fadme-gafarova-2": "/ru/zapis/fadme-gafarova.html", "/qt/sefiye-ennanova": "/ru/zapis/shefie-ennanova.html", "/qt/hayriye-ablayeva": "/ru/zapis/hayrie-ablaeva.html", "/qt/remzi-ametov-2": "/ru/index.html", "/qt/lenure-belalova-bizni-surgun-etkenler-arasinda-bir-ozbek-askeri-bar-edi-o-bizge-yardim-etti": "/ru/index.html", "/qt/usniye-abduraimova": "/ru/zapis/usnie-abduraimova.html", "/qt/fahri-karayev": "/ru/zapis/fahri-karaev.html", "/qt/emine-ganiyeva": "/ru/zapis/emine-ganieva.html", "/qt/elvira-asanova-2": "/ru/zapis/elvira-asanova.html", "/qt/inayet-ablatifova": "/ru/zapis/inaet-ablyatifova.html", "/qt/sefika-zeytullayeva": "/ru/zapis/shefika-zeytullaeva.html", "/qt/tamila-baybuganova-2": "/ru/zapis/tamila-baybuganova.html", "/qt/vait-mukhtarov-2": "/ru/zapis/vait-muhtarov.html", "/qt/acere-useinova": "/ru/zapis/adzhere-useinova.html", "/qt/remziye-katayeva": "/ru/zapis/remzie-kataeva.html", "/qt/meryem-mambetova-2": "/ru/zapis/meryem-mambetova.html", "/qt/nadiye-seydamet-men-suv-icmege-istegende-qarsima-avtomatni-tuttilar": "/ru/index.html", "/qt/musredin-halilov": "/ru/zapis/musredin-halilov.html", "/qt/ayder-alimov-ozbeklerge-bizim-boynuzlarimiz-bar-dep-ayta-ediler": "/ru/index.html", "/qt/sikuriye-ablayeva-nasil-etip-sag-qaldiq-ala-daa-anlap-olamayim": "/ru/index.html", "/qt/perit-murzametov": "/ru/zapis/perit-murzametov.html", "/qt/celal-celebiyev": "/ru/zapis/dzhelyal-chelebiev.html", "/qt/sadiq-alimov": "/ru/zapis/sadyk-alimov.html", "/qt/zera-magometova": "/ru/zapis/zera-magometova.html", "/qt/alime-abdullayeva-2": "/ru/zapis/alime-abdullaeva.html", "/qt/zeytulla-ciygoz": "/ru/zapis/zeytulla-chiygoz.html", "/qt/sukriye-suleymanova": "/ru/zapis/shukrie-suleymanova.html", "/qt/украденное-детство-наджие-фазыловой-2": "/ru/index.html", "/qt/seit-veli-seitmemetov": "/ru/zapis/seit-veli-seitmemetov.html", "/qt/zeki-bey-kokkoz-koyunde-qirimtatarlar-tutun-asray-ediler": "/ru/index.html", "/qt/lira-kurtiyeva": "/ru/index.html", "/qt/edem-abduraimov-2": "/ru/zapis/edem-abduraimov.html", "/qt/cevair-saliyeva": "/ru/zapis/dzhevair-salieva.html", "/qt/zevriye-osman": "/ru/zapis/zevrie-muslyadin.html", "/qt/server-amzayev": "/ru/zapis/server-amzaev.html", "/qt/klara-azizova-bizni-en-son-ciqardilar": "/ru/index.html", "/qt/gulsan-memetova-2": "/ru/zapis/gulshan-memetova.html", "/qt/tair-usta-qirimga-qaytmaga-ant-ettim": "/ru/index.html", "/qt/sofiya-yalpacik-bizim-korgen-kunlerimiz-pek-qorqunc-edi": "/ru/index.html", "/qt/nadir-aziyev-biz-askerlerni-evimizde-musafir-ete-edik-olar-ise-bizni-surgun-ettiler": "/ru/index.html", "/qt/remziye-osmanova": "/ru/zapis/remzie-osmanova.html", "/qt/sefiqa-demirci": "/ru/zapis/shefika-demirdzhi.html", "/qt/murvet-ganiyeva-bizim-evimizde-militsiya-hadimi-yasay": "/ru/zapis/murvet-ganieva.html", "/qt/sevqiye-azizova-surgun-etilmemek-icun-askerlerge-aqayga-ciqmaq-kerekmiz-dep-ayta-ediler": "/ru/index.html", "/qt/zulfiye-yakubova-2": "/ru/zapis/zulfie-yakubova.html", "/qt/ruhiye-asanova-2": "/ru/zapis/ruhie-asanova.html", "/qt/ayse-bekirova-terekler-cecek-acqanda-men-dunyaga-keldim": "/ru/index.html", "/qt/usniye-seytmemetova-2": "/ru/zapis/usnie-seytmemetova.html", "/ru": "/ru/razdel/o-proekte.html", "/ru/lica-deportacii": "/ru/index.html", "/ru/kontakti": "/ru/index.html", "/ru/komanda-proekta": "/ru/index.html", "/ru/моя-история": "/ru/index.html", "/ru/интервью-зеры-бекировой": "/ru/index.html", "/ru/pro-deportaciyu-2": "/ru/razdel/o-deportacii.html", "/ru/literatura": "/ru/index.html", "/ru/deportaciya-v-cifrah": "/ru/index.html", "/ru/prinyat-uchastie": "/ru/index.html", "/ru/deportaciya-v-isskustve": "/ru/index.html", "/moya-istoriya": "/ru/index.html", "/vzyati-uchast": "/ru/index.html", "/deportaciya-u-cifrah": "/ru/index.html", "/komanda-proiektu": "/ru/index.html", "/deportaciya-u-mistectvy": "/ru/index.html", "/kontakty": "/ru/index.html", "/pro-deportaciyu": "/ru/index.html", "/інтервю-зери-бекірової": "/ru/index.html", "/oblichcha-deportacii": "/ru/index.html", "/en": "/en/razdel/o-proekte.html", "/en/project-team": "/en/index.html", "/en/my-story": "/en/index.html", "/en/participate": "/en/index.html", "/en/contacts": "/en/index.html", "/en/faces-of-deportation": "/en/index.html", "/en/interviews-with-zera-bekirova": "/en/index.html", "/en/deportation-numbers": "/en/index.html", "/en/the-departation-arts": "/en/index.html", "/en/deportation": "/en/razdel/o-deportacii.html", "/en/about-the-project-2": "/en/index.html", "/qt/zera-bekirova-ile-intervyular": "/ru/index.html", "/qt": "/ru/index.html", "/qt/sanatta-surgunlik-saifeleri": "/ru/index.html", "/qt/surgunlik-aqqinda-raqamlarnen-aks-etilgen-malumat": "/ru/index.html", "/qt/menim-ikayem": "/ru/index.html", "/qt/surgunlik-aqqinda": "/ru/index.html", "/qt/kontaktlar": "/ru/index.html", "/qt/surgunlik-saatlari": "/ru/index.html", "/qt/istirak-etmek": "/ru/index.html", "/qt/dunden-bugune-75-yil": "/ru/index.html", "/qt/3152-2": "/ru/index.html", "/qt/zevide-ismailova-2": "/ru/index.html", "/qt/adile-ametova-2": "/ru/index.html", "/qt/leniye-minabilova-2": "/ru/index.html", "/qt/nuri-asanov-2": "/ru/index.html", "/qt/nariman-abdurahmanov": "/ru/index.html", "/qt/izzet-izzetdinov-2": "/ru/index.html", "/qt/leyla-apti": "/ru/index.html", "/qt/ayse-gaziyeva": "/ru/index.html", "/qt/vasfiye-hairova": "/ru/index.html", "/qt/muhterem-dilaver": "/ru/index.html", "/qt/abhair-abkelamov": "/ru/zapis/abhair-abkelyamov.html", "/qt/murvet-ganiyeva": "/ru/zapis/murvet-ganieva.html", "/qt/haytarma-2013-bediy-film": "/ru/index.html", "/qt/cujaya-molitva-2017-bediy-film": "/ru/index.html", "/qt/surgun-installatsiya-media-sanalastirma": "/ru/index.html", "/qt/1944-2019-vesiqali-film": "/ru/index.html", "/qt/arzu-2018-film": "/ru/index.html", "/qt/faciani-korip-keckenlernin-omur-ikayeleri": "/ru/index.html", "/qt/surgunlik-saatlary": "/ru/index.html", "/ru/rustem-eminov": "/ru/index.html", "/ru/ot-vchera-do-segodnya-75-let": "/ru/index.html", "/ru/ление-минабилова": "/ru/index.html", "/ru/нариман-абдурахманов": "/ru/index.html", "/ru/зевиде-исмаилова": "/ru/index.html", "/ru/иззет-иззетдинов-2": "/ru/index.html", "/ru/дилявер-мухтерем": "/ru/index.html", "/ru/айше-газиева-2": "/ru/index.html", "/ru/лейля-апти-2": "/ru/index.html", "/ru/адиле-аметова": "/ru/index.html", "/ru/васфие-хаирова-2": "/ru/index.html", "/ru/нури-асанов-2": "/ru/index.html", "/ru/guzel-qirim": "/ru/index.html", "/ru/hudojestvenniy-film-haytarma": "/ru/index.html", "/ru/документальный-фильм-мечта-2018": "/ru/index.html", "/ru/hudojestvenniy-film-chujaya-molitva": "/ru/index.html", "/ru/dokumentalniy-film-1944-2019": "/ru/index.html", "/ru/surgun-инсталляция-медиа-хэппенинг": "/ru/index.html", "/ru/prestuplenie-glazami-ochevidcev": "/ru/index.html", "/3148-2": "/ru/index.html", "/від-учора-до-сьогодні-75-років": "/ru/index.html", "/мухтеремов-дилявер": "/ru/index.html", "/аметова-адиле": "/ru/index.html", "/иззет-иззетдинов": "/ru/index.html", "/исмаилова-зевиде": "/ru/index.html", "/васфие-хаирова": "/ru/index.html", "/минабилова-ление": "/ru/index.html", "/нури-асанов": "/ru/index.html", "/лейля-апти": "/ru/index.html", "/наріман-абдурахманов": "/ru/index.html", "/айше-газиева": "/ru/index.html", "/татарлыгъым": "/ru/index.html", "/мурвет-ганієва": "/ru/zapis/murvet-ganieva.html", "/абхаір-абкелямов": "/ru/zapis/abhair-abkelyamov.html", "/arzu-мрія": "/ru/index.html", "/художній-фільм-хайтарма-2013": "/ru/index.html", "/обличчя-депортації": "/ru/index.html", "/художній-фільм-чужа-молитва-2017": "/ru/index.html", "/документальний-фільм-1944-2019": "/ru/index.html", "/surgun-інсталяція-медіа-геппенінг": "/ru/index.html", "/zlochin-vustami-ochevidtca": "/ru/index.html", "/en/from-yesterday-to-today-is-75-years": "/en/index.html", "/en/3146-2": "/en/index.html", "/en/vasfie-khairova": "/en/index.html", "/en/izzet-izzetdinov": "/en/index.html", "/en/leniye-minabilova": "/en/index.html", "/en/nuri-asanov": "/en/index.html", "/en/adile-ametova": "/en/index.html", "/en/leylya-apti": "/en/index.html", "/en/ayshe-gaziyeva": "/en/index.html", "/en/dilyaver-muhterem": "/en/index.html", "/en/zevide-ismailova": "/en/index.html", "/en/nariman-abdurakhmanov": "/en/index.html", "/en/documentary-dream-2018": "/en/index.html", "/en/feature-film-haytarma-2013": "/en/index.html", "/en/the-documentary-1944-2019-2": "/en/index.html", "/en/surgun-installation-media-happening": "/en/index.html", "/en/feature-film-87-children-2017": "/en/index.html", "/en/crime-through-stories-of-witnesses": "/en/index.html", "/en/faces-ofdeportation": "/en/index.html"};
+(function(){
+  var p = decodeURIComponent(location.pathname).toLowerCase().replace(/\/+$/,'');
+  var base = '';
+  var m = p.match(/^(\/[^\/]*tamirlar)(\/|$)/);
+  if (m && MAP[p] === undefined) { base = m[1]; p = p.slice(m[1].length) || ''; }
+  var t = MAP[p];
+  if (t) location.replace(base + t);
+})();
+</script></body></html>
