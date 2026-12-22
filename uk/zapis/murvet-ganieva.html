@@ -1,0 +1,302 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Мурвет Ганієва — Tamırlar</title><style>*{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;color:#0B0D0C;background:#D8E0DF;line-height:1.6;font-size:17px}
+a{color:#A61E2A;text-decoration:none}a:hover{text-decoration:underline}
+img{max-width:100%}
+.top{padding:34px 32px 24px;display:flex;align-items:center;justify-content:center}
+.top img{height:112px;display:block}
+nav.main{background:#111413;position:sticky;top:0;z-index:50}
+nav.main ul{list-style:none;margin:0 auto;padding:0;max-width:1480px;display:flex;flex-wrap:wrap;justify-content:center;gap:0}
+nav.main li{position:relative}
+nav.main a{display:block;color:#D8E0DF;font-size:12px;letter-spacing:.8px;text-transform:uppercase;font-weight:500;padding:17px 11px;white-space:nowrap}
+nav.main a:hover{color:#fff;background:#A61E2A;text-decoration:none}
+nav.main a.on{color:#A61E2A}
+nav.main li.lang{margin-left:6px}
+nav.main li.lang.first{margin-left:28px;border-left:1px solid #2c3230;padding-left:10px}
+nav.main li.lang a{padding:17px 8px;letter-spacing:1.2px;color:#8b9693}
+nav.main li.lang a.on{color:#D8E0DF}
+nav.main a.on:hover{color:#fff}
+nav.main li ul{display:none;position:absolute;left:0;top:100%;background:#111413;min-width:260px;flex-direction:column;padding:6px 0;gap:0}
+nav.main li:hover ul{display:flex}
+nav.main li ul a{padding:11px 20px;letter-spacing:1.1px}
+.hero{position:relative;background:#0B0D0C center 40%/cover no-repeat;color:#fff;padding:120px 32px 110px;text-align:center;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(6,7,7,.34),rgba(6,7,7,.56))}
+.hero>*{position:relative}
+.hero h1{margin:0;font-size:54px;font-weight:900;letter-spacing:-.5px;color:#A61E2A;line-height:1.08;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hero p{margin:14px auto 0;max-width:40em;font-size:19px;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.hero .credit{position:absolute;right:16px;bottom:10px;margin:0;font-size:11px;letter-spacing:.6px;color:rgba(255,255,255,.45);text-shadow:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px 70px}
+.crumbs{font-size:12px;color:#6d7876;margin:26px 0 0;letter-spacing:1.4px;text-transform:uppercase}
+h1.pg{font-size:40px;margin:26px 0 10px;font-weight:900;letter-spacing:-.4px}
+h2{font-size:25px;margin:38px 0 14px;font-weight:900}
+.lead{font-size:19px;color:#3c4442;max-width:46em}
+.filters{background:#fff;padding:18px 22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:26px}
+.filters label{font-size:12px;letter-spacing:2px;color:#6d7876;margin-right:6px}
+.filters select{font:inherit;font-size:15px;padding:9px 12px;border:1px solid #cdd6d5;background:#fff;color:#0B0D0C;width:230px}
+.filters input{font:inherit;font-size:15px;padding:9px 12px;border:1px solid #cdd6d5;background:#fff;color:#0B0D0C}
+.filters input{min-width:260px;flex:1}
+.filters button{font:inherit;font-size:15px;background:none;border:0;color:#A61E2A;cursor:pointer}
+.count{font-size:12px;color:#6d7876;margin:20px 0;letter-spacing:1.6px;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:#fff;display:block;color:inherit;transition:transform .12s}
+.card .thumb{position:relative;aspect-ratio:16/9;background:#0B0D0C center/cover no-repeat}
+.card .thumb:after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:#A61E2A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23fff'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/22px no-repeat}
+.card .nm{position:absolute;left:0;bottom:0;right:0;padding:12px 16px;color:#fff;font-size:15px;letter-spacing:2px;text-transform:uppercase;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.card .b{padding:18px 20px 20px}
+.card h3{margin:0 0 8px;font-size:19px;color:#A61E2A}
+.card p{margin:0 0 6px;font-size:15px;color:#3c4442}
+.card:hover{transform:translateY(-3px)}
+.tag{display:inline-block;font-size:11px;letter-spacing:1px;text-transform:uppercase;padding:4px 10px;margin-top:10px;background:#D8E0DF;color:#3c4442}
+.rec{display:grid;grid-template-columns:1fr 350px;gap:30px;margin-top:14px}
+.player{aspect-ratio:16/9;background:#0B0D0C}
+.player iframe{width:100%;height:100%;border:0;display:block}
+.cardbox{background:#fff;padding:26px}
+.cardbox .ttl{font-size:12px;letter-spacing:2px;color:#A61E2A;margin-bottom:16px;text-transform:uppercase}
+.cardbox dt{font-size:13px;color:#6d7876;margin-top:14px}
+.cardbox dd{margin:2px 0 0;font-size:15px}
+.txt{max-width:44em;font-size:19px;background:#fff;padding:30px 36px}
+.txt p{margin:0 0 1em}
+hr{border:0;border-top:1px solid #b9c5c3;margin:44px 0 0}
+.hint{font-size:14px;color:#6d7876;margin-top:12px}
+.places{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:19px;margin:0;padding:0;list-style:none}
+.old{text-decoration:line-through;text-decoration-color:#A61E2A;text-decoration-thickness:3px}
+.big{font-size:54px;font-weight:900;margin:20px 0 2px;letter-spacing:-.6px}
+.ren{font-size:13px;letter-spacing:2px;color:#A61E2A;margin:8px 0 0;text-transform:uppercase}
+.cblock{margin:30px 0;background:#fff}
+.cblock>h3{background:#A61E2A;color:#fff;margin:0;padding:20px 28px;font-size:21px;line-height:1.35;font-weight:900}
+.cblock .sub2{background:#0B0D0C;margin:0;padding:14px 28px;font-size:15px;color:#D8E0DF}
+.cblock .body{padding:6px 28px 24px}
+.cblock .grp{font-size:12px;letter-spacing:2px;color:#A61E2A;margin:24px 0 0;text-transform:uppercase}
+.cnum{font-size:12px;letter-spacing:2px;color:#6d7876;padding:16px 28px 0;text-transform:uppercase}
+.wit{padding:18px 0;border-bottom:1px solid #e3e9e8}
+.wit:last-child{border-bottom:0}
+.wit p{margin:0;font-size:19px}
+.wit .who{display:block;margin-top:8px;font-size:13px;color:#A61E2A;font-weight:700}
+.toc{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 10px}
+.toc a{padding:11px 16px;font-size:15px;background:#fff;color:#0B0D0C;line-height:1.4;max-width:46em}
+.prose{background:#fff;padding:34px 44px;font-size:19px}
+.prose p{max-width:46em}
+.prose p{margin:0 0 1em}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:24px}
+.tile{background:#fff;padding:26px 28px;display:block;color:inherit}
+.tile b{display:block;font-size:19px;color:#A61E2A;margin-bottom:6px}
+.tile span{font-size:15px;color:#3c4442}
+.tile:hover{text-decoration:none;transform:translateY(-3px)}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:26px}
+.pers{margin:0;background:#fff}
+.pers img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.pers figcaption{padding:20px 22px 24px}
+.pers b{display:block;font-size:21px;font-weight:900;color:#0B0D0C}
+.pers span{display:block;margin-top:5px;font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:#A61E2A}
+@media(max-width:980px){.team{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.team{grid-template-columns:1fr}}
+.hit{background:#fff;padding:20px 24px;margin-bottom:16px}
+.hit>a{font-size:20px;font-weight:900}
+.hit p{margin:10px 0 0;font-size:16px;color:#3c4442;line-height:1.55}
+.hit p.en{color:#6d7876;font-style:italic}
+mark{background:#F6D9DC;color:#0B0D0C;padding:0 2px}
+#q{min-width:340px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+.big1{background:#fff;padding:30px 32px}
+.big1 b{display:block;font-size:46px;font-weight:900;color:#A61E2A;line-height:1.05;letter-spacing:-1px}
+.big1 span{display:block;margin-top:10px;font-size:17px;color:#3c4442}
+h2.sect{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#A61E2A;margin:44px 0 16px;font-weight:900}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.nm1{background:#fff;padding:22px 24px}
+.nm1 b{display:block;font-size:34px;font-weight:900;color:#0B0D0C;line-height:1.1;letter-spacing:-.5px}
+.nm1 span{display:block;margin-top:7px;font-size:15px;color:#3c4442;line-height:1.4}
+.nm1.zero b{color:#A61E2A;font-size:56px}
+@media(max-width:980px){.nums{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}}
+@media(max-width:620px){.nums{grid-template-columns:1fr}}
+.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:22px}
+.rule{background:#fff;padding:22px 24px 26px;position:relative}
+.rule b{display:block;font-size:58px;font-weight:900;line-height:1;color:#c3cecc;letter-spacing:-2px}
+.rule span{display:block;margin-top:10px;font-size:16px;line-height:1.4;color:#0B0D0C}
+.qlist{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.qblock{background:#fff;padding:24px 28px 26px}
+.qblock h3{margin:0 0 12px;font-size:17px;font-weight:900;color:#A61E2A;line-height:1.3}
+.qblock ul{margin:0;padding-left:20px}
+.qblock li{font-size:16px;line-height:1.5;margin-bottom:7px;color:#3c4442}
+@media(max-width:980px){.rules{grid-template-columns:repeat(2,1fr)}.qlist{grid-template-columns:1fr}}
+@media(max-width:620px){.rules{grid-template-columns:1fr}}
+footer.site{background:#0B0D0C;color:#D8E0DF;padding:48px 32px 56px;margin-top:50px}
+.foot-in{max-width:1136px;margin:0 auto}
+.foot-txt{margin:0 0 28px;font-size:15px;color:#9fadab;max-width:56em;line-height:1.55}
+.logos{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.logos span{background:#fff;padding:13px 18px;display:flex;align-items:center;height:86px}
+.logos img{display:block}
+.foot-nav{margin:26px 0 0;font-size:15px}
+@media(max-width:980px){.grid,.tiles{grid-template-columns:repeat(2,1fr)}.rec{grid-template-columns:1fr}}
+@media(max-width:620px){.grid,.tiles{grid-template-columns:1fr}.hero h1{font-size:34px}.top img{height:64px}}
+</style></head><body>
+<div class="top"><a href="../index.html"><img src="../../media/tamirlar-logo-dark.png" alt="Tamırlar"></a></div>
+<nav class="main"><ul>
+<li><a href="../razdel/o-proekte.html">Про проєкт</a></li>
+<li><a href="../razdel/komanda.html">Команда проєкту</a></li>
+<li><a href="../index.html">Історії депортації</a></li>
+<li><a href="../razdel/o-deportacii.html">Про депортацію ▾</a>
+ <ul><li><a href="../razdel/o-deportacii.html">Про депортацію</a></li>
+     <li><a href="../razdel/deportaciya-v-cifrah.html">Депортація у цифрах</a></li></ul></li>
+<li><a href="../poisk.html">Пошук</a></li>
+<li><a href="../svidetelstva.html">Спростування</a></li>
+<li><a href="../razdel/prinyat-uchastie.html">Взяти участь</a></li>
+<li><a href="../razdel/kontakty.html">Контакти</a></li>
+<li class="lang first"><a href="../../ru/zapis/murvet-ganieva.html">RU</a></li><li class="lang"><a class="on" href="../../uk/zapis/murvet-ganieva.html">UA</a></li><li class="lang"><a href="../../en/zapis/murvet-ganieva.html">EN</a></li></ul></nav>
+
+<div class="wrap">
+<p class="crumbs"><a href="../index.html">Tamırlar</a> → Історії депортації → Мурвет Ганієва</p>
+<h1 class="pg">Мурвет Ганієва</h1>
+<div class="rec">
+ <div><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/uI3BP-xy0GU?rel=0" allowfullscreen></iframe></div>
+ <p class="hint"><a href="https://www.youtube.com/watch?v=uI3BP-xy0GU" target="_blank">відкрити на YouTube</a> · <a href="https://tamirlar.com/ru/%d0%bc%d1%83%d1%80%d0%b2%d0%b5%d1%82-%d0%b3%d0%b0%d0%bd%d0%b8%d0%b5%d0%b2%d0%b0/" target="_blank">оригінал: tamirlar.com</a></p>
+ <p class="lead" style="margin-top:18px">Будинок, в якому народилася Мурвет Ганієвва, досі стоїть в Ялті. Після заслання їй навіть вдалося побувати в ньому, проте у нього були вже інші господарі. А сама Мурвет ханим так і не переїхала після стількох років заслання додому. Адже її рідний будинок більше не належав їй.</p></div>
+ <div class="cardbox"><div class="ttl">Картка</div><dl><dt>Рік народження</dt><dd>1935</dd><dt>Вік під час депортації</dt><dd>9 років</dd><dt>Місце народження</dt><dd>Ялта</dd><dt>Звідки виселили</dt><dd>Алушта (жила в тітки; родина — з Ялти)</dd><dt>Родина на момент виселення</dt><dd>мати Айше, 33 роки, з чотирма дітьми — Зера, Мустафа, Сайде, Зарема; Мурвет — окремо, з бабусею і дідусем</dd><dt>Батько</dt><dd>з 1941 року на фронті, моряк</dd><dt>Місце заслання</dt><dd>Туйтюба, Ташкентська область; мати з дітьми — спершу Татарстан, потім Марійська АРСР, місто Волзьк</dd><dt>Возз’єднання родини</dt><dd>1946 або 1948 рік, на виклик тітки</dd><dt>Робота на засланні</dt><dd>Дерев’яний комбінат, робітниця, з 16 років; мати — комбінат МАРБУМ</dd><dt>Освіта</dt><dd>3–4 класи</dd><dt>Втрати</dt><dd>донька тітки, дідусь, бабуся; сестра Зера померла в Узбекистані, брат — у Волзьку</dd><dt>З п’ятьох дітей живі троє</dt><dd>Мурвет, Сайде, Зарема</dd><dt>Що сталося з будинком</dt><dd>будинок у Ялті цілий, у ньому живуть інші</dd><dt>Повернення до Криму</dt><dd>не повернулася, живе у Волзьку</dd><dt>Запис</dt><dd>із циклу «Інтерв’ю Зери Бекірової»</dd><dt>Мова запису</dt><dd>російська</dd></dl></div></div>
+<hr><h2>Повний текст</h2><div class="txt"><p>— Моє прізвище Ганієва. Коли ми жили тут, в Криму, у мами було 5 дітей. Моя тітка приїжджає з Алушти до нас, до Криму, каже: «Сестро, давай я одну дівчинку заберу, тобі буде важко». Вона сказала: «Візьми». Бере мене. Привозить в Алушту. Я живу в Алушті. Коли нас виселяли з Криму, мама була з 4 дітьми.
+— З якого села?
+— З Ялти.
+— Ви в Ялті народилися?
+— Я в Ялті народилася.
+— У самій?
+— У самій. Навіть наш будинок там є.
+— У Ялті. Не в Дерекої і не в Ай-Василі?
+— Ні, в самій Ялті.
+— Ваш будинок там ще стоїть?
+— У нашому будинку міліціонер живе.
+— Живуть там? Вас пускали коли-небудь в будинок?
+— Не пам’ятаю, в якому році приїхала я в Крим. Там був один наш родич. Пішли з ним. Зайшли у двір, і я кажу господині: «Ми тут народилися. Всі п’ятеро. Стакан води дайте». Ця жінка дала мені води. Я випила, і ми пішли. Вона сказала: «Тут хто ні приходить, всі рідня. Ви всі тут народилися». І потім ми пішли. Коли нас виселяли, я з бабусею і дідусем була в Алушті. Нас в інше місце, в Узбекистан привезли.
+— Ви пам’ятаєте, як вас виселяли? Як виводили з будинків? Ви в якому році народилися?
+— Я 1935 року народження.
+— 1935 рік. Ви повинні пам’ятати. Вам було 9 років.
+— Коли почали бомбити…
+— Алушту…
+— Ялту… Алушту. Потім моя бабуся з дому тітки дещо принесла з речей. Ми нічого не взяли з собою, коли виходили.
+— Чому?
+— Нас привезли в Узбекистан. Дали нам там будиночок. Узбецький будиночок.
+— В Узбекистан куди саме ви приїхали?
+— Туйтюба.
+— Туйтюба. Ташкентська область.
+— Так. Нам там дали будинок. Пол — земля, стіни — земля.
+— Вікон, дверей не було?
+— Вікно було, і двері були. Дах був зроблений з соломи, з очерету. Так ми і жили в цьому будинку. Потім мама сюди нас привезла. В Волзький.
+— Мама, тато?
+— Тато був на війні.
+— На війні? Не в трудармії?
+— На війні був.
+— Батько в 1941-му році пішов?
+— У 1941-му пішов. Він був моряк.
+— Мурвет апа, якою за рахунком дитиною ви були?
+— Я друга була.
+— Значить був хтось старше?
+— Старше мене була Зера апа.
+— У вас була сестра. Потім ви. Потім ще троє молодших.
+— Сестра, Мустафа, Сайде і Зарема.
+— Вони залишилися з мамою?
+— Вони з мамою залишилися.
+— Їх виселили і привезли до Марійська, так?
+— Їх привезли в Марійську республіку, але спочатку вони потрапили в Татарстан. 4 або 5 вагонів було. Моя мама завжди казала: «Привезли нас в Татарстан. Я їх заберу. Заберу я їх». Росіяни думали, що у кримських татар є роги. Їм же так сказали. Так, вони так говорили. Мовляв, у них є роги. Коли поїзд прибув на вокзал, всі почали виходити з вагонів, а росіяни говорили: «Які вони красиві всі». Мамі було 33 роки. 5 дітей. Їх привезли в бараки. Вошивий барак, говорили. Жили в бараці. Потім дали окремий барак, окрему кімнату, ми там жили.
+— Ваша мама працювала?
+— Мама працювала на комбінаті МАРБУМ.
+— З моменту приїзду? З моменту приїзду сюди, в Марійськ?
+— Так. Єврей-директор всім кримським татарам дав роботу. Взяв на завод. Бабуся теж почала працювати, бабуся Анифе. Одна бабуся Анифе була, а інша — Гульшан.
+— Ви не сказали, як звали маму.
+— Айше.
+— Айше. Як мама дивилася сама 4 дітей тут?
+— Коли бабуся Анифе влаштувала на роботу в МАРБУМ, мама сказала своїй свекрусі: «Мамо, ти кидай роботу, дивись за дітьми». Вона пішла з роботи і дивилася 4 дітей. А тітка, яка забрала мене до себе і привезла в Алушту, вона знову приїхала до мами в Ялту в гості. Їх усіх з Криму депортували. Потім почала нас шукати. Нас знайшла в Тюйтюбе. Вона за викликом забрала нас сюди, в Волзький.
+— В якому році?
+— Чи то в 1946-му, чи то в 1948-му році. Ось так. З бабусею і з дідусем.
+— Утрьох приїхали?
+— Ще дочка тітки. Я була четверта. Вони всі померли. В живих тільки я залишилася.
+— Бабуся, дідусь тут померли, так?
+— Тут померли. Дочка тітки теж тут померла.
+— Вона молода померла? Як? Коли?
+— Вони молоді були, хворіли. А що було в Узбекистані? Я там по воді босоніж ходила. Після того, як померла дочка моєї тітки, помер і дідусь, потім бабуся. Я вижила. Зараз мені 84 роки.
+— Де ви працювали?
+— Я на Древкомбінаті працювала.
+— Він теж був там, де МАРБУМ?
+— Біля МАРБУМа, було ще один завод. Я там в Древкомбінаті працювала.
+— Ким ви там працювали?
+— Робітникам була.
+— Ви тут вчилися в школі?
+— Тут вчилася, закінчила чи 4 класу, чи 3. Дивлюся, мама сама працює, а сім’я велика. І я влаштувалася на роботу в Древкомбінат.
+— Скільки вам було років?
+— У 16 років пішла туди.
+— У 16 років закінчили 4 клас?
+— Так.
+— Пізно пішли в школу, так?
+— Так, пізно пішла.
+— Ви до мами переїхали, так?
+— Так, ми з мамою в одному місці були. Дідусь мамі сказав: «Айше, ця дівчинка тебе буде дивитися», — сказав і на мене показав. До самої смерті дивилася маму, вона тут померла. У цій квартирі. Це була мамина квартира. МАРБУМ видав.
+— А інші брати і сестри? Як вони жили?
+Зера апа померла в Узбекистані. Розповідала ж про Анифе, це її дочка, вона зараз в Криму. Братик теж тут помер.
+— З 5 дітей хто залишився?
+— Ми залишилися втрьох.
+— Втрьох залишилися.
+— Я, сестричка Зарема і сестричка Сайде.
+— Вони де живуть?
+Сестричку Сайде приїхала дочка забрала, вони в Криму живуть. Вона інсульт перенесла. Зарема живе в Добром, у них там свій будинок. Мені дуже сподобався. У них там 5 кімнат.
+— Коли ви їздили в Крим?
+— В минулому році.
+— Перший раз поїхали? Або до цього теж їздили?
+— До цього я їздила, але так, мимо.
+— Знайшли свій будинок?
+— Так, знайшла.
+— Пам’ятали його?
+— Так, пам’ятала. Коли бомбили, коли нас виселяли, Зера апа ходила до другого класу, там, в Криму. Витягла з портфеля книжки, почала класти туди виделки-ложки. І каже бабусі: «На, бабуся, візьми цю сумку». А бабуся взяла цю сумку і викинула. У нас вдома були кам’яні стіни, дуже високі. Вона викинула її за паркан, і, здається, народу на голову впала ця сумка.
+— Чому?
+— «Нас ведуть, щоб убити. Як євреїв убивали, так і нас уб’ють. Нас так ведуть», — сказала. Не потрібно було нічого. Але мама казала, що коли прийшли нас депортувати, в руках рушниці… «Ви не бійтеся, вас в гарне місце везуть», — говорили. Потім побачили дідуся в шапці і кажуть: «Це хто, Чапаєв?» На цю шапку дивлячись. «Ні, це наш батько», — відповіла мама. Так і живемо в Волзькому.
+— Ви вже звикли тут?
+— Уже звикли.
+— Хотіли б до Криму повернутися?
+— Іноді хочу, іноді…
+— Хотіли б ви жити в Ялті?
+— Звичайно, хотіли б жити в своєму будинку. Але нам там вдома немає.</p></div>
+
+<hr><h2>Цей запис спростовує</h2><p><a href="../svidetelstva.html#c1">Кримських татар виселили за те, що вони співпрацювали з німцями</a> · <a href="../svidetelstva.html#c2">Людям дали час зібратися</a> · <a href="../svidetelstva.html#c3">Переселенцям забезпечили нормальні умови</a> · <a href="../svidetelstva.html#c5">На засланні їх прийняли, місцеві допомагали — нічого страшного не було</a> · <a href="../svidetelstva.html#c6">Майно описали, за залишене обіцяли відшкодувати</a></p>
+</div>
+<script>
+(function(){
+var q=new URLSearchParams(location.search).get('q'); if(!q) return;
+function stem(w){w=w.toLowerCase().replace(/\u0451/g,'\u0435');
+ if(/^[\u0430-\u044f-]+$/.test(w)){ if(w.length>5) w=w.replace(/(ами|ями|ого|ему|ому|ыми|ими|ях|ам|ям|ах|ов|ев|ью|ия|ии|ие|ей|ем|ом|ой|ую|юю|ые|ий|ым|им|ых|их)$/,'');
+ if(w.length>4) w=w.replace(/[аеийоуыьэюя]$/,''); }
+ else if(/^[a-z'-]+$/.test(w)){ if(w.length>5) w=w.replace(/(ing|ies|ed|es|s)$/,''); }
+ return w;}
+var ws=q.toLowerCase().split(/[^0-9a-z\u0430-\u044f'-]+/).filter(function(w){return w.length>1});
+if(!ws.length) return;
+var pat=ws.map(function(w){var st=stem(w); if(st.length<3) st=w;
+ return st.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+(/^[\u0430-\u044f-]+$/.test(w)?'[\u0430-\u044f]{0,4}':'[a-z]{0,3}')}).join('|');
+var rx=new RegExp('('+pat+')','gi');
+var first=null;
+['.txt','.cardbox','.lead'].forEach(function(sel){
+ document.querySelectorAll(sel).forEach(function(root){
+  var it=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),ns=[],n;
+  while(n=it.nextNode()) ns.push(n);
+  ns.forEach(function(node){
+   if(!rx.test(node.nodeValue)) return; rx.lastIndex=0;
+   var sp=document.createElement('span');
+   sp.innerHTML=node.nodeValue.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})
+     .replace(rx,'<mark>$1</mark>');
+   node.parentNode.replaceChild(sp,node);
+   if(!first) first=sp.querySelector('mark');
+  });
+ });
+});
+if(first) setTimeout(function(){first.scrollIntoView({block:'center'})},60);
+})();
+</script>
+<footer class="site"><div class="foot-in">
+<p class="foot-txt">Проєкт веде Fundacja Krymski Dom. Опис архіву ведеться за підтримки Австрійського культурного форуму у Варшаві, Ukraine Office Austria, Міністерства європейських і міжнародних справ Австрії та Австрійсько-української комісії істориків. Проєкт реалізується у співпраці з Українським інститутом у Києві та Ініціативою кримськотатарських студій.</p>
+<p class="foot-txt" style="margin-top:-18px">Живопис на сторінках сайту — Рустем Емінов, серія «Депортація» («Унутма»).</p>
+<div class="logos">
+<span><img src="../../media/krymski-dom-logo.png" alt="Krymski Dom" style="height:46px"></span>
+<span><img src="../../media/forum_austr_logo_trim.png" alt="Austriackie Forum Kultury" style="height:30px"></span>
+<span><img src="../../media/ukraine-office-austria_logo_black.svg" alt="Ukraine Office Austria" style="height:54px"></span>
+<span><img src="../../media/BMEIA_Logo_srgb_EN.svg" alt="BMEIA" style="height:54px"></span>
+<span><img src="../../media/OEUHK_logo_long_vertical.svg" alt="OEUHK" style="height:62px"></span>
+<span><img src="../../media/ukrainian-institute-logo-web.png" alt="Ukrainian Institute" style="height:38px"></span>
+<span><img src="../../media/inicjatywa-studiow-krymskotatarskich-hi.png" alt="Inicjatywa Studiow Krymskotatarskich" style="height:62px"></span>
+</div>
+<p class="foot-nav"><a href="mailto:kontakt@krymskidom.pl">kontakt@krymskidom.pl</a> · <a href="../index.html">Історії депортації</a> · <a href="../svidetelstva.html">Спростування</a></p>
+</div></footer></body></html>
