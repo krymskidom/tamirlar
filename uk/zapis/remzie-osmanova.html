@@ -1,0 +1,252 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ремзіє Османова — Tamırlar</title><style>*{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;color:#0B0D0C;background:#D8E0DF;line-height:1.6;font-size:17px}
+a{color:#A61E2A;text-decoration:none}a:hover{text-decoration:underline}
+img{max-width:100%}
+.top{padding:34px 32px 24px;display:flex;align-items:center;justify-content:center}
+.top img{height:112px;display:block}
+nav.main{background:#111413;position:sticky;top:0;z-index:50}
+nav.main ul{list-style:none;margin:0 auto;padding:0;max-width:1480px;display:flex;flex-wrap:wrap;justify-content:center;gap:0}
+nav.main li{position:relative}
+nav.main a{display:block;color:#D8E0DF;font-size:12px;letter-spacing:.8px;text-transform:uppercase;font-weight:500;padding:17px 11px;white-space:nowrap}
+nav.main a:hover{color:#fff;background:#A61E2A;text-decoration:none}
+nav.main a.on{color:#A61E2A}
+nav.main li.lang{margin-left:6px}
+nav.main li.lang.first{margin-left:28px;border-left:1px solid #2c3230;padding-left:10px}
+nav.main li.lang a{padding:17px 8px;letter-spacing:1.2px;color:#8b9693}
+nav.main li.lang a.on{color:#D8E0DF}
+nav.main a.on:hover{color:#fff}
+nav.main li ul{display:none;position:absolute;left:0;top:100%;background:#111413;min-width:260px;flex-direction:column;padding:6px 0;gap:0}
+nav.main li:hover ul{display:flex}
+nav.main li ul a{padding:11px 20px;letter-spacing:1.1px}
+.hero{position:relative;background:#0B0D0C center 40%/cover no-repeat;color:#fff;padding:120px 32px 110px;text-align:center;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(6,7,7,.34),rgba(6,7,7,.56))}
+.hero>*{position:relative}
+.hero h1{margin:0;font-size:54px;font-weight:900;letter-spacing:-.5px;color:#A61E2A;line-height:1.08;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hero p{margin:14px auto 0;max-width:40em;font-size:19px;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.hero .credit{position:absolute;right:16px;bottom:10px;margin:0;font-size:11px;letter-spacing:.6px;color:rgba(255,255,255,.45);text-shadow:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px 70px}
+.crumbs{font-size:12px;color:#6d7876;margin:26px 0 0;letter-spacing:1.4px;text-transform:uppercase}
+h1.pg{font-size:40px;margin:26px 0 10px;font-weight:900;letter-spacing:-.4px}
+h2{font-size:25px;margin:38px 0 14px;font-weight:900}
+.lead{font-size:19px;color:#3c4442;max-width:46em}
+.filters{background:#fff;padding:18px 22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:26px}
+.filters label{font-size:12px;letter-spacing:2px;color:#6d7876;margin-right:6px}
+.filters select{font:inherit;font-size:15px;padding:9px 12px;border:1px solid #cdd6d5;background:#fff;color:#0B0D0C;width:230px}
+.filters input{font:inherit;font-size:15px;padding:9px 12px;border:1px solid #cdd6d5;background:#fff;color:#0B0D0C}
+.filters input{min-width:260px;flex:1}
+.filters button{font:inherit;font-size:15px;background:none;border:0;color:#A61E2A;cursor:pointer}
+.count{font-size:12px;color:#6d7876;margin:20px 0;letter-spacing:1.6px;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:#fff;display:block;color:inherit;transition:transform .12s}
+.card .thumb{position:relative;aspect-ratio:16/9;background:#0B0D0C center/cover no-repeat}
+.card .thumb:after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:#A61E2A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23fff'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/22px no-repeat}
+.card .nm{position:absolute;left:0;bottom:0;right:0;padding:12px 16px;color:#fff;font-size:15px;letter-spacing:2px;text-transform:uppercase;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.card .b{padding:18px 20px 20px}
+.card h3{margin:0 0 8px;font-size:19px;color:#A61E2A}
+.card p{margin:0 0 6px;font-size:15px;color:#3c4442}
+.card:hover{transform:translateY(-3px)}
+.tag{display:inline-block;font-size:11px;letter-spacing:1px;text-transform:uppercase;padding:4px 10px;margin-top:10px;background:#D8E0DF;color:#3c4442}
+.rec{display:grid;grid-template-columns:1fr 350px;gap:30px;margin-top:14px}
+.player{aspect-ratio:16/9;background:#0B0D0C}
+.player iframe{width:100%;height:100%;border:0;display:block}
+.cardbox{background:#fff;padding:26px}
+.cardbox .ttl{font-size:12px;letter-spacing:2px;color:#A61E2A;margin-bottom:16px;text-transform:uppercase}
+.cardbox dt{font-size:13px;color:#6d7876;margin-top:14px}
+.cardbox dd{margin:2px 0 0;font-size:15px}
+.txt{max-width:44em;font-size:19px;background:#fff;padding:30px 36px}
+.txt p{margin:0 0 1em}
+hr{border:0;border-top:1px solid #b9c5c3;margin:44px 0 0}
+.hint{font-size:14px;color:#6d7876;margin-top:12px}
+.places{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:19px;margin:0;padding:0;list-style:none}
+.old{text-decoration:line-through;text-decoration-color:#A61E2A;text-decoration-thickness:3px}
+.big{font-size:54px;font-weight:900;margin:20px 0 2px;letter-spacing:-.6px}
+.ren{font-size:13px;letter-spacing:2px;color:#A61E2A;margin:8px 0 0;text-transform:uppercase}
+.cblock{margin:30px 0;background:#fff}
+.cblock>h3{background:#A61E2A;color:#fff;margin:0;padding:20px 28px;font-size:21px;line-height:1.35;font-weight:900}
+.cblock .sub2{background:#0B0D0C;margin:0;padding:14px 28px;font-size:15px;color:#D8E0DF}
+.cblock .body{padding:6px 28px 24px}
+.cblock .grp{font-size:12px;letter-spacing:2px;color:#A61E2A;margin:24px 0 0;text-transform:uppercase}
+.cnum{font-size:12px;letter-spacing:2px;color:#6d7876;padding:16px 28px 0;text-transform:uppercase}
+.wit{padding:18px 0;border-bottom:1px solid #e3e9e8}
+.wit:last-child{border-bottom:0}
+.wit p{margin:0;font-size:19px}
+.wit .who{display:block;margin-top:8px;font-size:13px;color:#A61E2A;font-weight:700}
+.toc{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 10px}
+.toc a{padding:11px 16px;font-size:15px;background:#fff;color:#0B0D0C;line-height:1.4;max-width:46em}
+.prose{background:#fff;padding:34px 44px;font-size:19px}
+.prose p{max-width:46em}
+.prose p{margin:0 0 1em}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:24px}
+.tile{background:#fff;padding:26px 28px;display:block;color:inherit}
+.tile b{display:block;font-size:19px;color:#A61E2A;margin-bottom:6px}
+.tile span{font-size:15px;color:#3c4442}
+.tile:hover{text-decoration:none;transform:translateY(-3px)}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:26px}
+.pers{margin:0;background:#fff}
+.pers img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.pers figcaption{padding:20px 22px 24px}
+.pers b{display:block;font-size:21px;font-weight:900;color:#0B0D0C}
+.pers span{display:block;margin-top:5px;font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:#A61E2A}
+@media(max-width:980px){.team{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.team{grid-template-columns:1fr}}
+.hit{background:#fff;padding:20px 24px;margin-bottom:16px}
+.hit>a{font-size:20px;font-weight:900}
+.hit p{margin:10px 0 0;font-size:16px;color:#3c4442;line-height:1.55}
+.hit p.en{color:#6d7876;font-style:italic}
+mark{background:#F6D9DC;color:#0B0D0C;padding:0 2px}
+#q{min-width:340px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+.big1{background:#fff;padding:30px 32px}
+.big1 b{display:block;font-size:46px;font-weight:900;color:#A61E2A;line-height:1.05;letter-spacing:-1px}
+.big1 span{display:block;margin-top:10px;font-size:17px;color:#3c4442}
+h2.sect{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#A61E2A;margin:44px 0 16px;font-weight:900}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.nm1{background:#fff;padding:22px 24px}
+.nm1 b{display:block;font-size:34px;font-weight:900;color:#0B0D0C;line-height:1.1;letter-spacing:-.5px}
+.nm1 span{display:block;margin-top:7px;font-size:15px;color:#3c4442;line-height:1.4}
+.nm1.zero b{color:#A61E2A;font-size:56px}
+@media(max-width:980px){.nums{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}}
+@media(max-width:620px){.nums{grid-template-columns:1fr}}
+.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:22px}
+.rule{background:#fff;padding:22px 24px 26px;position:relative}
+.rule b{display:block;font-size:58px;font-weight:900;line-height:1;color:#c3cecc;letter-spacing:-2px}
+.rule span{display:block;margin-top:10px;font-size:16px;line-height:1.4;color:#0B0D0C}
+.qlist{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.qblock{background:#fff;padding:24px 28px 26px}
+.qblock h3{margin:0 0 12px;font-size:17px;font-weight:900;color:#A61E2A;line-height:1.3}
+.qblock ul{margin:0;padding-left:20px}
+.qblock li{font-size:16px;line-height:1.5;margin-bottom:7px;color:#3c4442}
+@media(max-width:980px){.rules{grid-template-columns:repeat(2,1fr)}.qlist{grid-template-columns:1fr}}
+@media(max-width:620px){.rules{grid-template-columns:1fr}}
+footer.site{background:#0B0D0C;color:#D8E0DF;padding:48px 32px 56px;margin-top:50px}
+.foot-in{max-width:1136px;margin:0 auto}
+.foot-txt{margin:0 0 28px;font-size:15px;color:#9fadab;max-width:56em;line-height:1.55}
+.logos{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.logos span{background:#fff;padding:13px 18px;display:flex;align-items:center;height:86px}
+.logos img{display:block}
+.foot-nav{margin:26px 0 0;font-size:15px}
+@media(max-width:980px){.grid,.tiles{grid-template-columns:repeat(2,1fr)}.rec{grid-template-columns:1fr}}
+@media(max-width:620px){.grid,.tiles{grid-template-columns:1fr}.hero h1{font-size:34px}.top img{height:64px}}
+</style></head><body>
+<div class="top"><a href="../index.html"><img src="../../media/tamirlar-logo-dark.png" alt="Tamırlar"></a></div>
+<nav class="main"><ul>
+<li><a href="../razdel/o-proekte.html">Про проєкт</a></li>
+<li><a href="../razdel/komanda.html">Команда проєкту</a></li>
+<li><a href="../index.html">Історії депортації</a></li>
+<li><a href="../razdel/o-deportacii.html">Про депортацію ▾</a>
+ <ul><li><a href="../razdel/o-deportacii.html">Про депортацію</a></li>
+     <li><a href="../razdel/deportaciya-v-cifrah.html">Депортація у цифрах</a></li></ul></li>
+<li><a href="../poisk.html">Пошук</a></li>
+<li><a href="../svidetelstva.html">Спростування</a></li>
+<li><a href="../razdel/prinyat-uchastie.html">Взяти участь</a></li>
+<li><a href="../razdel/kontakty.html">Контакти</a></li>
+<li class="lang first"><a href="../../ru/zapis/remzie-osmanova.html">RU</a></li><li class="lang"><a class="on" href="../../uk/zapis/remzie-osmanova.html">UA</a></li><li class="lang"><a href="../../en/zapis/remzie-osmanova.html">EN</a></li></ul></nav>
+
+<div class="wrap">
+<p class="crumbs"><a href="../index.html">Tamırlar</a> → Історії депортації → Ремзіє Османова</p>
+<h1 class="pg">Ремзіє Османова</h1>
+<div class="rec">
+ <div><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/yAqUKuQXw38?rel=0" allowfullscreen></iframe></div>
+ <p class="hint"><a href="https://www.youtube.com/watch?v=yAqUKuQXw38" target="_blank">відкрити на YouTube</a> · <a href="https://tamirlar.com/ru/ремзие-османова/" target="_blank">оригінал: tamirlar.com</a></p>
+ <p class="lead" style="margin-top:18px">У день депортації Ремзіє маленькою дівчинкою посла корів. Коли вона повернулася додому, двері будинку були опечатані, а навколо не було ні душі. Але їй не вдалося уникнути посилання. Ремзіє, яка закінчила лише три класи, вислали далеко за межі батьківщини в незнайомі бавовняні поля.</p></div>
+ <div class="cardbox"><div class="ttl">Картка</div><dl><dt>Звідки виселили</dt><dd>село <a href="../selo/kayalsat.html">Къаялсат</a></dd><dt>Місце народження</dt><dd>Керч</dd><dt>Рік народження</dt><dd>1930, Керч; родина переїхала в село Дормен, потім <a href="../selo/kayalsat.html">Къаялсат</a></dd><dt>Вік під час депортації</dt><dd>13 років</dd><dt>Освіта</dt><dd>3 класи (четвертий не довчилася)</dd><dt>Родина на момент виселення</dt><dd>батько (мулла), мачуха, три її доньки, бабуся — семеро</dd><dt>Втрати</dt><dd>мати померла до війни, залишивши п’ятьох дітей; батько помер на засланні, могила в Узбекистані; брат Абдрепі загинув на фронті у Фінляндії</dd><dt>Місце заслання</dt><dd>Андижанська область, станція Къургантепе, 3-тє відділення</dd><dt>Батько в дорозі</dt><dd>роздавав хліб по всьому ешелону — знав російську</dd><dt>Мова запису</dt><dd>кримськотатарська</dd></dl></div></div>
+<hr><h2>Повний текст</h2><div class="txt"><p>—	Якого ви року народження? Де народилися?
+—	У 1930 році, в Керчі.
+—	У 1930 році, в Керчі. У місті народилися, так?
+—	Я була дитиною, не знаю. Через кілька років після народження тато переїхав в село. Мама захворіла. Сильно захворіла. Вона сказала, що не хоче вмирати в Керчі, просилася в село. Він привіз її в село. В село … Село, наприклад, К’аранг’ит, К’арджібіє — таких кілька сіл поспіль було. Коли я була дитиною, знала всі назви. У селі К’аранг’ит жила мамина рідна сестра. Приїхавши в це село, в двох кілометрах від них в селі Дормен купили будинок. Це те, що я чула. Ми жили в цьому будинку. Чи багато, чи мало, не знаю. У мене були брати, одного звали Умер, іншого — Абдрепі. Була сестра Еміне, і молодший брат Якуб, маленький зовсім, він ще повзав. Мама померла, залишивши п’ятьох дітей.
+—	Коли вас депортували, скільки вам було років?
+—	Класи порахувати?
+—	Порахуйте.
+—	Коли ми переїхали в село мачухи, тато віддав мене в перший клас. Я закінчила другий, третій, четвертий класи, а потім були канікули. Я пам’ятаю як зараз. Коли я була на канікулах, приїхала додому, двері замкнені. Мачуха сказала мені піти пасти корів. Я посла їх, потім повернулася, а двері замкнені. Це в селі К’айалсат. В один момент я прийшла, двері замкнені, злякалася, я не знала, що сталося. В той момент я повинна була вчитися в 4 класі, тобто мені було 12-13 років.
+—	Двері закриті, вдома нікого немає?
+—	Ні! Опечатали! Мені було 13 років, ось і рахуй. У цей момент до мене підійшов один солдат. Запитав російською, що я шукаю. Я плакала. Він сказав: «Іди, мама з татом біля колгоспу». Біля колгоспу було багато машин. А я пішла пасти корів, пісні співаю, квіти збираю, у мене немає проблем. Потім приходжу додому. Хочу сказати мамі, що я привела корову. А двері замкнені. А потім один солдат мені каже: «Ти, напевно, хотіла б побачити маму з татом… Де ти була?» Я пасла кримськотатарською.
+—	Тобто дома вас не було.
+—	Він сказав: «Іди до колгоспу, мама, тато — всі там». Дивлюся, там машини. І зібралися всі-всі. Кожна машина повна-повна. В той момент мене побачила моя мачуха. «Ремзіє, донечко, ти маленька, тобі нічого не скажуть. Іди, нас депортують. Вони двері опечатали, ти її відкрий, зайди додому і візьми одну сковорідку і одну ковдру, більше нічого не потрібно». Вдома було багато всього. Я взяла сковорідку, а за мною знову той солдат прийшов. Запитав мене, що я тут шукаю. «Нічого, мені потрібно дещо взяти», — відповіла я. «Бери швидко і йди», — сказав він мені. Зайшла, я ж знаю, де лежить сковорода і ковдра, взяла швидко і пішла до колгоспу. Пішла сіла в машину. Віддала речі мамі. Я нічого не питаю. Щось пам’ятаю, щось не пам’ятаю, я ж тільки 4 класи закінчила.
+—	Не розумієте ж.
+—	Потім нас відвезли в одне місце, це російське село, я забула, як воно називається. Постелили ось стільки соломи, будуть укладати народ на неї, жителів К’аялсата. Лягли на це сіно, прокинулися, вже ранок. Ешелон приїхав.
+—	Ви не пам’ятаєте назву села, так?
+—	Моє село називалося К’аялсат.
+—	Ні-ні, інше село.
+—	Це було російське село, по дорозі до Керчі, біля дороги. Звідки мені знати? Я знала, але вже забула. Я все забула. Було так, як я розповідаю. Наказали всім встати, одягнутися, зібрати свої речі. Більше нічого не дозволили взяти. Взяли одну валізу, що там в ньому було, я не знаю.
+—	Мачуха? Ваша мачуха взяла валізу?
+—	Так. Мачуха. Вона покликала мене до себе, каже, що ми з цього боку, йдемо до нас. Так ми поїхали на цих ешелонах. Нас, як дрова, повантажили в ці ешелони. їдемо. А я все ніяк не можу зрозуміти, що відбувається! Батьки кудись їдуть, не знаю. Місяць, 15 або 25 днів ми були в дорозі, точно сказати не можу. Я була маленька. Що я могла знати в 12 років?
+—	Скільки людей було депортовано з вашої сім’ї?
+—	З нашої сім’ї? Мачуха, її три дочки, синів не було, і я. П’ятеро. Папа забрав мене з дому. А сестра залишилася. З іншими сестрами. «Ось цю дитину забери, а цю залиш нам», — сказали. Я пішла: «Буду поруч з татом», — сказала. Мачуха, три її дочки і ще їх бабуся. Їх п’ятеро і нас двоє. Семеро загалом.
+—	Ви пам’ятаєте, як було в вагонах? Що там було всередині?
+—	Всередині вагона… Ми зайшли в вагон, а там довгий ешелон, розділений посередині. З цього боку твоя сім’я, з цього боку — моя. У кожному вагоні по 2-3 родини, скільки в цілому не знаю. Він довгий.
+—	Ви всією сім’єю з одного боку сиділи?
+—	Так. У тому вагоні одна сім’я з дітьми в одній стороні, інша сім’я — в іншій. Так було. Це я добре пам’ятаю. Їх поділили навпіл, приготували.
+—	У вагоні були померлі?
+—	Були. Але я на власні очі не бачила. У кількох людей померла мама. У Казахстані, виявляється, є мусульмани. Ешелон ж всюди зупинявся, де зупиняється і коли рушає, говорили. Так і їдемо. Потім хлопець з однієї вулиці побачив чоловіка (під час зупинки) і каже: «Нас депортують. Мама померла. Можна я вам залишу її тіло, зможете її поховати?» Я не бачила. Це розповідали мені. І цю жінку поховали. У Казахстані, виявляється, були мусульмани. Вони поховали. Потім цей хлопець їхав разом з нами. Потім ми доїхали до Узбекистану. Розповісти про того хлопчика?
+—	Розкажіть.
+—	Цей хлопець вчився, здобув освіту, став великою людиною. Я не знаю точно, якимось директором став. Потім він каже: «Ми були депортовані, і я залишив маму. Я хочу знайти могилу матері. Хто її поховав? Де її могила?» «Якщо я чогось досягну, почну заробляти, я поверну вам свій борг. Поховайте мою маму», — він же так сказав тоді. Я сама не знаю. Але всі про це говорили. Потім сказали, що вона померла в тій стороні, далеко. Ешелон же довгий. Звідки мені знати? Багато людей померло. А цю померлу жінку я добре знала. Син залишив її тіло в Казахстані, ці люди її поховали, а тепер, коли цей хлопчик став директором, через багато років життя в Узбекистані, він виріс, досяг чогось. Їде туди, а люди, що ховали маму, всі померли. Потім їх діти, онуки, починають згадувати цю історію, і таким чином, він повертає їм свій борг за могилу своєї матері.
+—	Що ви їли в вагонах?
+—	Про це я можу розповісти, це пам’ятаю. Коли вагон зупинявся або коли починав рух, в вагон приходили люди. «Послухайте, хто хоча б трохи говорить російською?» — запитали. Папа говорить: «А що потрібно? Я трохи знаю. Папа був муллою, освічений був. «Я все знаю, що вам потрібно?» — сказав він. «Нам потрібен хтось, хто буде розносити хліб в цьому ешелони. Ми зупинимося на цій станції, в цей час, в цей момент спустишся, візьмеш мішок і підеш за хлібом. Принесеш хліб і всім роздаси», — сказали. Папа всю дорогу займався хлібом.
+—	Ви пам’ятаєте, скільки днів були в дорозі? Скільки днів тривала дорога?
+—	В Узбекистан?
+—	Так.
+—	Хтось говорив, що 18 днів. Хтось 20. Точно не скажу. Дорога була дуже довгою. Ми потрапили в Андижанську область, станція К’ургантепе. А (родичі) потрапили в Самаркандську область, станція Джума. Звідки я знаю, наскільки вони далекі, синку? Ось так далеко. Я залишилася з тієї сім’єю… Андижанська область, станція К’ургантепе, третє відділення. У відділенні 10 будинків, в третьому ми з мачухою, її дочками і батьком. Я не знаю, скільки років ми там жили. Не пам’ятаю вже. Папа помер до того моменту. 
+—	Де помер тато?
+—	У третьому відділенні. Могила там, серед узбеків. Папа помер на руках у мачухи. Як його поховали, не знаю. Грошей не було, їжі не було. Так і поховали. Після того, як ми вийшли з вагонів, тато був муллою, скільки років, не знаю. Він був муллою, ходив від хати до хати, говорив всім, що все буде добре, читав молитви. Я не знаю, який це був рік. Одного разу його не стало, тато помер. У третьому відділенні в третьому будинку тато помер. Могила залишилася в Узбекистані. Брати померли на війні. Абдрепі помер в Фінляндії на війні, не повернувся. Умер після закінчення війни приїхав.
+—	Як брат після війни вас знайшов?
+—	Він жив в Узбекистані в колгоспі «Червоний маяк». Потім одного разу до нього хтось прийшов, привітався. Виявилося, що вони знали один одного раніше. З дитинства. «Так і так сталося, я втратив свою сім’ю», — сказав він. Я навіть знаю, як звали цю людину — Бор-Алі. Умер, я повинен поїхати в сторону Андижана, я не знайшов свою сім’ю, дітей у мене немає, світ такий», — сказав Бор-Алі моєму братові. На що Умер йому відповів: «Ось тобі трохи грошей, це те, що у мене є. Знайди там мою сестру Османову Ремзіє». І він їде прямо сюди. Приїжджає і потрапляє в перше відділення. А там жила Зейнеп — рідна сестра мами. Я жила у неї. І приходила до мачухи. То там, то тут була. Хто дасть хліба, туди і йшла. І там він мене знайшов. «Ремзіє тут? Чи є тут Ремзіє Османова?» — запитував він. «Так є. Ось тут», — відповіла я. Я була тоді ще маленька. Скільки мені було років? 13-15 років, ще не було 20-ти. Потім він покликав мене. Запитав, чи є у мене такий-то брат. На що я відповіла, що Абдурепі помер, а другий брат приїхав сюди, але я його ще не бачила. «Я знаю твого брата Умера. Він живе в колгоспі в Червоному маяку, в Узбекистані. Це він мене відправив, щоб я привіз тебе», — сказав він. «У тебе є трохи грошей? Хоча б кілька рублів?» — запитав він. Він не сказав, що у нього є гроші. Брат дав йому трохи. Все, що у нього було. «Я відвезу тебе», — сказав Бор-Алі. «Я не знаю нічого про гроші. Звідки мені взяти гроші? Я ледве знаходжу шматок хліба», — подумала я про себе, але вголос не сказала. Я не розповіла йому, як я мучилася. Потім він пішов шукати свою сім’ю. Через якийсь час він повернувся і питає мене, чи зібрала я грошей. Потім я взяла одну мотузку, одяглася (я з дому мачухи переїхала до рідної тітки) І щоб трохи заробити, я вирішила продавати гілки від бавовнику на ринку.
+Після того, як збирають бавовну, залишаються ось такі стебла. Я їх збирала, перев’язувала мотузкою, несла на собі… Жінки, які продавали хліб на ринку, їх купували. Туди носила, сюди носила. Не знаю, скільки разів я їх збирала, але зібрала 86 рублів. 86 рублів я поклала на вікно в будинку у мачухи. Гроші лежать, один день я прийшла — залишилося 85 рублів, здається, сестри купили хліб. Що я могла сказати? Один рубль взяли. Я не знала, які ціни були на тій вулиці, скільки коштував хліб — я нічого не знала. Потім прийшов той чоловік. Я йому сказала, що у мене є 85 рублів. Він сказав, що цього вистачить. Таким чином, він взяв мене з собою. Ми їхали то на машині, то на поїзді, то на віслюку. Пішки йти не дозволяв, не квапив, нічого поганого не сказав.
+Ми його давно знаємо, він мені як брат був, був їхнім другом. Потім ми приїхали в Джума. Коли ми туди приїхали, назустріч вийшла одна кримськотатарська жінка — Саніє. «Вай, Ремзіє, а ти звідки, сестричка?» — сказала вона. «Я і сама не знаю, звідки», — відповіла я. «А де живе мій брат?» — запитала. Вони мого брата називали еніште. Вона подумала. «Почекай», — сказала вона. «Іди по цій дорозі, 16 кілометрів треба пройти, твій брат в Червоному Маяку», — сказала вона.
+—	16 кілометрів треба пройти …
+—	Пішли ми в Червоний Маяк, шукаємо з тим чоловіком удвох. Йшли-йшли, на одній вулиці знайшли його, зайшли додому, а невістка одна. Коли ми зайшли в село, почали розпитувати у людей. «Де мій брат?» — запитала я. «Твій брат працює в кузні», — відповіла невістка.</p><p>Коли ми виїжджали з Криму, тварини вили і мукали,
+Крим залишився прикрашений квітами
+Крим залишився прикрашений квітами
+Я сумую за Кримом, за його золотим колосом,
+За птахами, що вільно літають його степом.
+За птахами, що вільно літають його степом.</p></div>
+<hr><h2>Місця в записі</h2><ul class="places"><li><a href="../selo/kayalsat.html">Къаялсат</a> <span style="color:#6b6459">→ Високе</span></li></ul>
+
+</div>
+<script>
+(function(){
+var q=new URLSearchParams(location.search).get('q'); if(!q) return;
+function stem(w){w=w.toLowerCase().replace(/\u0451/g,'\u0435');
+ if(/^[\u0430-\u044f-]+$/.test(w)){ if(w.length>5) w=w.replace(/(ами|ями|ого|ему|ому|ыми|ими|ях|ам|ям|ах|ов|ев|ью|ия|ии|ие|ей|ем|ом|ой|ую|юю|ые|ий|ым|им|ых|их)$/,'');
+ if(w.length>4) w=w.replace(/[аеийоуыьэюя]$/,''); }
+ else if(/^[a-z'-]+$/.test(w)){ if(w.length>5) w=w.replace(/(ing|ies|ed|es|s)$/,''); }
+ return w;}
+var ws=q.toLowerCase().split(/[^0-9a-z\u0430-\u044f'-]+/).filter(function(w){return w.length>1});
+if(!ws.length) return;
+var pat=ws.map(function(w){var st=stem(w); if(st.length<3) st=w;
+ return st.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+(/^[\u0430-\u044f-]+$/.test(w)?'[\u0430-\u044f]{0,4}':'[a-z]{0,3}')}).join('|');
+var rx=new RegExp('('+pat+')','gi');
+var first=null;
+['.txt','.cardbox','.lead'].forEach(function(sel){
+ document.querySelectorAll(sel).forEach(function(root){
+  var it=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),ns=[],n;
+  while(n=it.nextNode()) ns.push(n);
+  ns.forEach(function(node){
+   if(!rx.test(node.nodeValue)) return; rx.lastIndex=0;
+   var sp=document.createElement('span');
+   sp.innerHTML=node.nodeValue.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})
+     .replace(rx,'<mark>$1</mark>');
+   node.parentNode.replaceChild(sp,node);
+   if(!first) first=sp.querySelector('mark');
+  });
+ });
+});
+if(first) setTimeout(function(){first.scrollIntoView({block:'center'})},60);
+})();
+</script>
+<footer class="site"><div class="foot-in">
+<p class="foot-txt">Проєкт веде Fundacja Krymski Dom. Опис архіву ведеться за підтримки Австрійського культурного форуму у Варшаві, Ukraine Office Austria, Міністерства європейських і міжнародних справ Австрії та Австрійсько-української комісії істориків. Проєкт реалізується у співпраці з Українським інститутом у Києві та Ініціативою кримськотатарських студій.</p>
+<p class="foot-txt" style="margin-top:-18px">Живопис на сторінках сайту — Рустем Емінов, серія «Депортація» («Унутма»).</p>
+<div class="logos">
+<span><img src="../../media/krymski-dom-logo.png" alt="Krymski Dom" style="height:46px"></span>
+<span><img src="../../media/forum_austr_logo_trim.png" alt="Austriackie Forum Kultury" style="height:30px"></span>
+<span><img src="../../media/ukraine-office-austria_logo_black.svg" alt="Ukraine Office Austria" style="height:54px"></span>
+<span><img src="../../media/BMEIA_Logo_srgb_EN.svg" alt="BMEIA" style="height:54px"></span>
+<span><img src="../../media/OEUHK_logo_long_vertical.svg" alt="OEUHK" style="height:62px"></span>
+<span><img src="../../media/ukrainian-institute-logo-web.png" alt="Ukrainian Institute" style="height:38px"></span>
+<span><img src="../../media/inicjatywa-studiow-krymskotatarskich-hi.png" alt="Inicjatywa Studiow Krymskotatarskich" style="height:62px"></span>
+</div>
+<p class="foot-nav"><a href="mailto:kontakt@krymskidom.pl">kontakt@krymskidom.pl</a> · <a href="../index.html">Історії депортації</a> · <a href="../svidetelstva.html">Спростування</a></p>
+</div></footer></body></html>
